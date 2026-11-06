@@ -11,6 +11,7 @@
 - [Usare la console](Usare-la-console)
 - [Il tabellone e gli stili](Il-tabellone-e-gli-stili)
 - [Squadre, regolamento, audio e backup](Squadre-regolamento-audio-e-backup)
+- [Streaming su internet](Streaming)
 - [Domande frequenti](Domande-frequenti)
 
 **Progetto**

@@ -51,6 +51,7 @@ televisore) in un tabellone da palazzetto:
 | 🔊 **Sirene** | Sirena del gol e segnali di fine periodo, timeout e intervallo; si possono usare anche registrazioni proprie. |
 | 💾 **Sempre salvato** | La partita è salvata a ogni azione: se il PC si spegne, riparte da dov'era. |
 | 📴 **Offline** | Non serve internet, né per installarlo né durante la partita. |
+| 📱 **Streaming** | Se c'è internet, il pubblico segue la partita dal telefono con un link e un QR code fissi del palaghiaccio. [Come funziona](Streaming) |
 
 ## Gli stili del tabellone
 

@@ -14,7 +14,12 @@ scheda **Stile**; quella della console dal menu in alto. Sono indipendenti e res
 ### Serve internet?
 
 No. Né per installarlo, né durante la partita. Internet serve solo per scaricare l'installer (o
-copialo con una chiavetta).
+copialo con una chiavetta) e, se lo vuoi usare, per lo [streaming](Streaming).
+
+### Si può seguire la partita da casa o dal telefono?
+
+Sì, con lo [streaming su internet](Streaming): un link e un QR code fissi del palaghiaccio
+mostrano il tabellone in tempo reale. Serve internet sul PC della console.
 
 ### Il tabellone compare sullo schermo sbagliato
 
