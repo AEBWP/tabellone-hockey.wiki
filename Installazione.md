@@ -1,0 +1,60 @@
+# Installazione
+
+## Cosa serve
+
+- Un PC con **Windows 10 o 11** a 64 bit.
+- Il **maxischermo** (o un televisore o un proiettore) collegato al PC come **secondo schermo esteso**:
+  tasto `Windows` + `P` → **Estendi**.
+- Facoltativo: l'uscita audio del PC collegata all'impianto del palazzetto, per le sirene.
+- **Non serve internet**, né per installarlo né durante la partita.
+
+## Installare
+
+1. **Scarica** `Tabellone-Hockey-<versione>-installazione.exe` dalla pagina [Download](Download).
+   Se il PC del palaghiaccio non ha internet, copialo con una chiavetta USB.
+2. **Doppio clic** sul file.
+3. Se compare l'avviso blu **"PC protetto da Windows"**, clicca **Ulteriori informazioni →
+   Esegui comunque**. È normale: il programma non ha un certificato a pagamento.
+   [Leggi perché](Avviso-di-Windows).
+4. Segui le schermate di installazione: puoi lasciare tutto com'è. Non servono i permessi di
+   amministratore.
+5. Al termine trovi **Tabellone Hockey** sul desktop e nel menu Start.
+
+All'avvio compare subito una piccola finestra **"Avvio in corso…"**; dopo qualche secondo si
+apre il programma.
+
+## Primo avvio: scegliere gli schermi
+
+![Scelta degli schermi](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/scelta-schermi.png)
+
+1. Collega e accendi il maxischermo **prima** di aprire il programma.
+2. Premi **Mostra il numero su ogni schermo**: su ogni schermo compare un numero grande, così
+   capisci quale è quale.
+3. Scegli lo schermo della **Console** (il monitor del PC) e quello del **Tabellone** (il
+   maxischermo).
+4. Lascia la spunta **Ricorda la scelta** e premi **Avvia il tabellone**.
+
+Il tabellone si apre **a schermo intero** sul maxischermo, senza barre né cornici. Si può
+chiudere **solo dalla console** (pulsante **Chiudi tabellone**), così nessuno lo chiude per
+sbaglio. La scelta degli schermi si cambia in qualsiasi momento con il pulsante **Schermi…** in
+cima alla console.
+
+> Con **un solo schermo** il tabellone si apre in una finestra normale: comodo per provare il
+> programma a casa.
+
+## Aggiornare a una versione nuova
+
+Scarica la nuova versione dalla pagina [Download](Download) ed eseguila: sostituisce quella
+installata e **mantiene partita, squadre, loghi, regolamenti e impostazioni**. Non serve
+disinstallare prima. Se il programma è aperto, l'installazione lo chiude da sola.
+
+## Dove sono i dati
+
+Partita salvata, archivio squadre e impostazioni sono in `%APPDATA%\Tabellone Hockey` (si può
+incollare questo percorso nella barra di Esplora file). Per spostarli su un altro PC è più comodo
+il [backup](Squadre-regolamento-audio-e-backup#backup).
+
+## Disinstallare
+
+**Impostazioni di Windows → App → App installate → Tabellone Hockey → Disinstalla.**
+La disinstallazione **non cancella** i dati: reinstallando li ritrovi.

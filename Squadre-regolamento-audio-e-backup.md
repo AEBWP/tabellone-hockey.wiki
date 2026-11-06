@@ -1,0 +1,83 @@
+# Squadre, regolamento, audio e backup
+
+Le impostazioni si preparano prima della partita dalle schede in cima alla console. Le modifiche a
+squadre e stile compaiono **subito** sul tabellone.
+
+## Squadre
+
+![Scheda Squadre](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/console-squadre.png)
+
+Per ogni squadra (casa e ospite):
+
+- **Nome** completo (es. _Castori Valle_);
+- **Sigla sul tabellone**: il nome breve mostrato in grande (es. _CASTORI_). Se è lunga si adatta
+  da sola alla larghezza;
+- **Colore** della squadra, usato su tabellone, pulsanti e animazione del gol;
+- **Logo**: PNG, JPG, SVG o WebP, meglio con sfondo trasparente.
+
+**Archivio squadre**: con **Salva nell'archivio** la squadra resta memorizzata, con logo e colore;
+la volta dopo basta sceglierla dall'elenco.
+
+- **Inverti casa e ospiti** scambia le due squadre.
+- **Nascondi loghi** toglie i loghi dal tabellone per la partita in corso (con _Nuova partita_
+  tornano visibili).
+
+## Regolamento
+
+![Scheda Regolamento](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/console-regolamento.png)
+
+Si parte da un regolamento predefinito e si può modificare ogni voce:
+
+| Regolamento | Periodi | Intervallo | Supplementare | Rigori |
+| --- | --- | --- | --- | --- |
+| **Senior** | 3 × 20′ | 15′ | 5′ a 3 contro 3 | sì |
+| **Senior playoff** | 3 × 20′ | 15′ | 20′ a oltranza, 5 contro 5 | no |
+| **Giovanili** | 3 × 15′ | 10′ | no | no |
+| **Amatori / allenamento** | 3 × 15′ | 5′ | no | no |
+
+Si possono cambiare: numero e durata dei periodi, intervallo, decimi nell'ultimo minuto,
+supplementare (durata, quanti, giocatori in pista, pausa prima), rigori (tiratori per squadra),
+durata delle penalità (minore, maggiore, cattiva condotta), quanti giocatori possono essere
+penalizzati insieme, durata e numero dei timeout.
+
+**Regolamenti salvati**: dai un nome (es. _Under 13_) e premi **Salva** per ritrovarlo nella
+scelta di ogni nuova partita. Le modifiche valgono per la partita in corso dopo **Applica alla
+partita**.
+
+## Audio
+
+![Scheda Audio](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/console-audio.png)
+
+I suoni partono da soli al momento giusto:
+
+| Suono | Quando |
+| --- | --- |
+| **Sirena del gol** | Quando si preme GOL (non con le correzioni ±1) |
+| **Sirena di fine periodo** | Quando il tempo arriva a zero o si termina il periodo |
+| **Inizio timeout** | Due segnali brevi alla chiamata del timeout |
+| **Fine timeout** | Quando i secondi del timeout finiscono |
+| **Fine intervallo** | Tre segnali brevi: le squadre tornano in pista |
+
+- **Volume** e **audio sì/no** (tasto `M`).
+- Si può **disattivare** ogni singolo suono (es. se il palazzetto ha già la sua sirena) e
+  **provarlo** con ▶ Prova.
+- **Carica file…**: sostituisce un suono con una propria registrazione (MP3, WAV o OGG), per
+  esempio la sirena vera del palazzetto. Resta salvata nel programma; **Ripristina** torna al
+  suono incluso.
+- **Uscita audio**: sceglie dove mandare i suoni (casse del palazzetto, HDMI del maxischermo,
+  uscita predefinita di Windows).
+
+## Stile
+
+Vedi [Il tabellone e gli stili](Il-tabellone-e-gli-stili).
+
+## Backup
+
+![Scheda Backup](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/console-backup.png)
+
+- **Esporta**: salva in un file l'archivio delle squadre (con i loghi) e i regolamenti salvati.
+- **Importa**: carica un file di backup. Squadre e regolamenti vengono **aggiunti** a quelli
+  presenti; quelli già esistenti vengono aggiornati. Non viene cancellato niente.
+
+È il modo più comodo per preparare tutto a casa e **portarlo sul PC del palaghiaccio** con una
+chiavetta.

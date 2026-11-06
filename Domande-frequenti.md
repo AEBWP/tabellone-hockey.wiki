@@ -1,0 +1,69 @@
+# Domande frequenti
+
+### Windows dice "PC protetto da Windows" e "Editore sconosciuto". È un virus?
+
+No. Il programma non ha un **certificato di firma a pagamento**, quindi Windows non ne conosce
+l'autore. Clicca **Ulteriori informazioni → Esegui comunque**.
+[Spiegazione completa](Avviso-di-Windows).
+
+### Serve internet?
+
+No. Né per installarlo, né durante la partita. Internet serve solo per scaricare l'installer (o
+copialo con una chiavetta).
+
+### Il tabellone compare sullo schermo sbagliato
+
+Premi **Schermi…** in cima alla console, poi **Mostra il numero su ogni schermo** per capire quale
+è quale, e scegli di nuovo. Il maxischermo deve essere collegato in modalità **Estendi**
+(`Windows` + `P`) e acceso **prima** di aprire il programma.
+
+### Il tabellone non è a schermo intero
+
+Con un solo schermo collegato il tabellone si apre in una finestra normale (comodo per le prove).
+Collega il maxischermo e riapri il programma, oppure premi **Schermi…**.
+
+### Ho chiuso per sbaglio il tabellone
+
+Premi **Apri tabellone** nella console: riparte con punteggio e tempo giusti.
+
+### Non posso segnare un gol o una penalità
+
+La partita non è ancora iniziata: prima del via i comandi di gioco sono bloccati. Premi **▶ Avvia
+partita**. Dopo il via tutto è libero, anche a tempo fermo e durante il timeout.
+
+### Ho premuto GOL per sbaglio
+
+**↶ Annulla** nella cronaca (o `Ctrl` + `Z`). Per correggere il punteggio senza animazione usa
+**−1 / +1**.
+
+### Il cronometro ufficiale e quello del tabellone non coincidono
+
+**Correggi tempo…** sotto al tempo di gioco imposta il tempo esatto.
+
+### Non si sentono le sirene
+
+Scheda **Audio**: controlla il volume, che l'audio non sia disattivato (🔇, tasto `M`), che i
+suoni siano spuntati e l'**uscita audio** scelta. Prova con **▶ Prova**.
+
+### Il PC si è spento durante la partita
+
+Riapri il programma: la partita riparte da dov'era. Se il tempo era in moto ha continuato a
+scorrere, come il cronometro vero.
+
+### Come porto squadre e loghi sul PC del palaghiaccio?
+
+Scheda **Backup → Esporta** sul tuo PC, copia il file con una chiavetta, poi **Backup → Importa**
+sull'altro PC.
+
+### Come aggiorno il programma?
+
+Scarica la versione nuova dalla pagina [Download](Download) ed eseguila: i dati restano.
+
+### Perché le versioni sono 0.9.x?
+
+Il progetto è in **beta**: funziona, ma la **versione 1.0** arriverà dopo le prove sul campo al
+palaghiaccio.
+
+### Ho trovato un problema o ho un'idea
+
+Scrivila nella sezione [Issues](https://github.com/AEBWP/tabellone-hockey/issues) del progetto.

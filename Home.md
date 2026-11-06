@@ -1,1 +1,81 @@
-Welcome to the tabellone-hockey wiki!
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/icona.png" width="120" alt="Icona del Tabellone Hockey">
+</p>
+
+<h1 align="center">Tabellone Hockey</h1>
+
+<p align="center">
+  Tabellone segnapunti per l'<b>hockey su ghiaccio</b>, pensato per il palaghiaccio:<br>
+  una <b>console</b> per l'operatore sul PC e un <b>tabellone</b> a schermo intero sul maxischermo.<br>
+  Gratuito, in italiano, funziona <b>senza internet</b>.
+</p>
+
+<p align="center">
+  <a href="https://github.com/AEBWP/tabellone-hockey/releases/latest"><b>⬇️ Scarica l'ultima versione per Windows</b></a>
+  &nbsp;·&nbsp;
+  <a href="Download">Tutte le versioni</a>
+  &nbsp;·&nbsp;
+  <a href="Installazione">Come si installa</a>
+</p>
+
+> 🧪 **Il progetto è in beta** (versioni 0.9.x): funziona ed è usabile, ma non abbiamo ancora
+> raggiunto la **versione 1.0**, che arriverà dopo le prove sul campo al palaghiaccio. Segnalazioni
+> e suggerimenti sono benvenuti nella sezione
+> [Issues](https://github.com/AEBWP/tabellone-hockey/issues).
+
+![Il tabellone sul maxischermo (stile Arena)](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-arena.png)
+
+## Cos'è
+
+Il Tabellone Hockey trasforma un normale PC Windows con un secondo schermo (il maxischermo o un
+televisore) in un tabellone da palazzetto:
+
+- l'**operatore** usa la **console** sul monitor del PC: avvia e ferma il tempo, segna gol,
+  penalità, tiri e timeout;
+- il **pubblico** vede il **tabellone** a schermo intero: punteggio, tempo, periodo, penalità in
+  corso, superiorità numerica e animazioni dei gol con il logo della squadra.
+
+![La console dell'operatore](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/console-partita.png)
+
+## In breve
+
+| | |
+| --- | --- |
+| ⏱️ **Tempo preciso** | Cronometro al decimo di secondo nell'ultimo minuto, periodi, intervalli, supplementari e rigori gestiti in automatico. |
+| 🚨 **Penalità** | Minore, doppia minore, maggiore e cattiva condotta, con coda dei penalizzati e fine anticipata quando la squadra in superiorità segna. |
+| 🥅 **Gol** | Animazione a tutto schermo con il logo della squadra; correzioni del punteggio senza animazione. |
+| 🎨 **5 stili grafici** | Arena, Broadcast, Ghiaccio, Retrò e Classico, cambiabili anche a partita in corso. |
+| 📋 **Regolamenti** | Senior, Senior playoff, Giovanili, Amatori, oppure regole personalizzate e salvabili. |
+| 🛡️ **Squadre e loghi** | Archivio delle squadre con nome, sigla, colore e logo. |
+| 🔊 **Sirene** | Sirena del gol e segnali di fine periodo, timeout e intervallo; si possono usare anche registrazioni proprie. |
+| 💾 **Sempre salvato** | La partita è salvata a ogni azione: se il PC si spegne, riparte da dov'era. |
+| 📴 **Offline** | Non serve internet, né per installarlo né durante la partita. |
+
+## Gli stili del tabellone
+
+| Arena | Broadcast | Ghiaccio |
+| --- | --- | --- |
+| ![Arena](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-arena.png) | ![Broadcast](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-broadcast.png) | ![Ghiaccio](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-ghiaccio.png) |
+
+| Retrò | Classico | |
+| --- | --- | --- |
+| ![Retrò](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-retro.png) | ![Classico](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-classico.png) | |
+
+Tutti gli stili e le situazioni di gioco: [Il tabellone e gli stili](Il-tabellone-e-gli-stili).
+
+## Da dove cominciare
+
+1. **[Scarica](Download)** il file di installazione.
+2. **[Installalo](Installazione)**. Al primo avvio Windows mostra un avviso:
+   [è normale, ecco perché](Avviso-di-Windows).
+3. Leggi **[come si usa la console](Usare-la-console)** durante la partita.
+4. Prepara **[squadre, regolamento e audio](Squadre-regolamento-audio-e-backup)** prima della
+   partita.
+5. Qualcosa non va? **[Domande frequenti](Domande-frequenti)**.
+
+## Requisiti
+
+- PC con **Windows 10 o 11** (64 bit).
+- Un **secondo schermo** (maxischermo, proiettore o TV) collegato in modalità **Estendi**
+  (tasto `Windows` + `P`). Per provarlo basta anche un solo schermo.
+- Facoltativo: l'uscita audio del PC collegata all'impianto del palazzetto.

@@ -1,0 +1,82 @@
+# Il tabellone e gli stili
+
+Il tabellone è quello che vede il pubblico sul maxischermo. Mostra **nomi, loghi e colori delle
+squadre, punteggio, tempo, periodo, tiri in porta, penalità in corso e superiorità numerica**, e
+si aggiorna da solo a ogni azione dell'operatore. È pensato per schermi 16:9 e si adatta alla
+risoluzione del maxischermo.
+
+## I 5 stili
+
+Lo stile si sceglie dalla scheda **Stile** della console: il cambio è **immediato**, anche a
+partita in corso, e resta per le partite successive. Ogni stile ha una piccola **demo animata**
+(▶ Guarda la demo) per vederlo prima di sceglierlo.
+
+![Scelta dello stile](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/console-stile.png)
+
+### Arena
+
+Pannelli incorniciati e cifre da display, come nei palazzetti professionistici. Gol in stile TV
+con fascia diagonale e barra del punteggio.
+
+| Partita | Gol | Presentazione |
+| --- | --- | --- |
+| ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-arena.png) | ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-arena-gol.png) | ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-arena-presentazione.png) |
+
+### Broadcast
+
+Grafica piatta da diretta TV: colori pieni, punteggi su riquadri bianchi, tempo grande al centro.
+Gol con due ante che si chiudono sul tabellone.
+
+| Partita | Gol | Presentazione |
+| --- | --- | --- |
+| ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-broadcast.png) | ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-broadcast-gol.png) | ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-broadcast-presentazione.png) |
+
+### Ghiaccio
+
+Stile chiaro da torneo internazionale: schede bianche, testi blu notte e colori delle squadre come
+accento. Gol con un cerchio di colore che si allarga come un'onda sul ghiaccio.
+
+| Partita | Gol | Presentazione |
+| --- | --- | --- |
+| ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-ghiaccio.png) | ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-ghiaccio-gol.png) | ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-ghiaccio-presentazione.png) |
+
+### Retrò
+
+Il vecchio tabellone a lampadine: cifre a 7 segmenti, scritte a puntini, loghi pixelati. Gol con
+insegna lampeggiante e scritta che scorre.
+
+| Partita | Gol | Presentazione |
+| --- | --- | --- |
+| ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-retro.png) | ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-retro-gol.png) | ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-retro-presentazione.png) |
+
+### Classico
+
+Grafica morbida con sfumature e bagliori, punteggi molto grandi. Gol a tutto schermo nel colore
+della squadra con raggi luminosi.
+
+| Partita | Gol | Presentazione |
+| --- | --- | --- |
+| ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-classico.png) | ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-classico-gol.png) | ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-classico-presentazione.png) |
+
+## Le situazioni di gioco
+
+Esempi nello stile Arena: il tabellone cambia da solo in base a quello che succede.
+
+| | |
+| --- | --- |
+| **Superiorità con penalità in coda** (5 contro 3) ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-arena-superiorita.png) | **Ultimo minuto**, con i decimi di secondo ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-arena-ultimo-minuto.png) |
+| **Timeout** con il conto alla rovescia ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-arena-timeout.png) | **Intervallo** tra i periodi ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-arena-intervallo.png) |
+| **Supplementare** 3 contro 3 ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-arena-supplementare.png) | **Rigori**, tiro per tiro ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-arena-rigori.png) |
+| **Finale** ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-arena-finale.png) | |
+
+## Presentazione prima della partita
+
+Finché il tempo non parte, il tabellone mostra la presentazione **"squadra A VS squadra B"**, con
+una grafica diversa per ogni stile. Premendo **▶ Avvia partita** il tabellone passa con
+un'animazione alla grafica di gioco.
+
+## Loghi
+
+Se le squadre hanno un logo (scheda **Squadre**), compare accanto al nome e nell'animazione del
+gol. Con **Nascondi loghi** si tolgono per la partita in corso, per esempio se solo una delle
+due squadre ne ha uno.

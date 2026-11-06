@@ -1,0 +1,109 @@
+# Usare la console
+
+La console è la finestra dell'operatore, sul monitor del PC. Tutto quello che si fa qui compare
+subito sul tabellone del maxischermo.
+
+![La console durante la partita](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/console-partita.png)
+
+La schermata **Partita** ha tre colonne:
+
+- a **sinistra** la squadra di **casa**, a **destra** quella **ospite**: punteggio, pulsante
+  **GOL**, tiri in porta, timeout e penalità;
+- al **centro** il **tempo di gioco** e, sotto, la **cronaca** della partita.
+
+In alto ci sono le schede (**Partita, Squadre, Stile, Regolamento, Audio, Backup**), lo stato del
+tabellone (aperto/chiuso), **Nuova partita…** e la **Guida** (`F1`). Accanto alle funzioni meno
+ovvie c'è un pulsante **?** che spiega a cosa servono.
+
+## Prima della partita
+
+![Console prima del via](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/console-prepartita.png)
+
+Finché la partita non è iniziata il tabellone mostra la **presentazione "squadra A VS squadra
+B"** e nella console è attivo solo il pulsante verde **▶ Avvia partita**. Gol, tiri, penalità,
+timeout e correzioni del tempo sono **bloccati** (anche dalla tastiera), così non si può segnare
+niente per errore prima dell'ingaggio.
+
+Prima del via si possono preparare [squadre, regolamento e stile](Squadre-regolamento-audio-e-backup).
+
+## Il tempo
+
+- **▶ Avvia partita / ▶ Avvia tempo** e **■ Ferma tempo**: pulsante grande al centro oppure
+  **barra spaziatrice**.
+- Il tempo è sempre preciso: è calcolato dall'orologio del PC, non "a scatti". Nell'ultimo minuto
+  mostra i **decimi di secondo**.
+- A zero il periodo finisce da solo: suona la sirena, parte l'**intervallo** con il suo conto
+  alla rovescia e poi il periodo successivo è pronto. **Termina intervallo** lo chiude prima.
+- **Correggi tempo…**: imposta il tempo esatto se il cronometro ufficiale è diverso.
+- **Fine periodo**: porta il tempo a zero e passa all'intervallo (se il cronometro non era
+  sincronizzato).
+- **Fine partita**: chiude la partita con il punteggio attuale e mostra "FINALE".
+
+Supplementari e rigori partono da soli quando servono, secondo il [regolamento](Squadre-regolamento-audio-e-backup#regolamento).
+
+## Gol e punteggio
+
+- **GOL** (o tasto `C` per la casa, `O` per gli ospiti): registra il gol nella cronaca, fa
+  partire l'**animazione sul tabellone** e la **sirena**. Se la squadra era in superiorità
+  numerica, chiude da sola la penalità minore dell'avversario.
+- **−1 / +1**: **correzioni** del punteggio, **senza animazione** e senza effetti sulle penalità.
+  Utili quando l'arbitro annulla o convalida un gol dopo una verifica, anche durante un timeout.
+
+## Tiri in porta
+
+**−** e **+** sotto ogni squadra (scorciatoia `Maiusc` + `C` / `O`).
+
+## Penalità
+
+1. Scrivi il **numero di maglia** nel riquadro **N°**.
+2. Premi la durata: **2′** (minore, anche con `Invio`), **2′+2′** (doppia minore), **5′**
+   (maggiore), **10′** (cattiva condotta).
+
+La penalità compare sul tabellone e scorre **solo quando il tempo è in moto**. Al massimo **due
+giocatori per squadra** scontano la penalità insieme: gli altri restano **"in attesa"** e partono
+da soli. Il tabellone mostra la **superiorità numerica** (es. 5 contro 4).
+
+- **Termina**: chiude in anticipo una penalità.
+- **✕**: la cancella se è stata inserita per errore.
+
+## Timeout
+
+**Chiama timeout** ferma il tempo e mostra sul tabellone il conto alla rovescia (30 secondi di
+norma). Si chiude da solo oppure con **Termina**. Il numero tra parentesi indica quanti timeout
+restano alla squadra.
+
+## Cronaca e annulla
+
+La **cronaca** al centro elenca gol e penalità con periodo e minuto. Il pulsante **↶ Annulla**
+(o `Ctrl` + `Z`) annulla l'ultima azione, per esempio un gol premuto per sbaglio.
+
+## Scorciatoie da tastiera
+
+| Tasto | Azione |
+| --- | --- |
+| `Spazio` | Avvia / ferma il tempo |
+| `C` | Gol squadra di casa |
+| `O` | Gol squadra ospite |
+| `Maiusc` + `C` | Tiro in porta casa |
+| `Maiusc` + `O` | Tiro in porta ospiti |
+| `Ctrl` + `Z` | Annulla l'ultima azione |
+| `M` | Audio sì / no |
+| `F1` | Apri / chiudi la guida |
+
+![Guida rapida (F1)](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/console-guida.png)
+
+## Nuova partita
+
+**Nuova partita…** in alto a destra: azzera punteggio, tempo e penalità e permette di scegliere
+il regolamento. Squadre e stile restano quelli impostati.
+
+## Chiudere il programma
+
+Chiudendo la console compare una conferma con il punteggio e la situazione della partita (e un
+avviso se il tempo sta ancora scorrendo). Il pulsante predefinito è **Annulla**, per evitare
+chiusure accidentali. Il tabellone sul maxischermo si chiude insieme alla console.
+
+![Conferma di chiusura](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/console-chiusura.png)
+
+La partita resta **salvata**: riaprendo il programma riparte esattamente da dov'era, anche dopo
+uno spegnimento improvviso del PC.
