@@ -34,11 +34,19 @@ Si parte da un regolamento predefinito e si può modificare ogni voce:
 | **Senior playoff** | 3 × 20′ | 15′ | 20′ a oltranza, 5 contro 5 | no |
 | **Giovanili** | 3 × 15′ | 10′ | no | no |
 | **Amatori / allenamento** | 3 × 15′ | 5′ | no | no |
+| **Bambini** | 3 × 12′ | 3′ | no | no |
+
+Nel regolamento **Bambini** suona anche la **sirena del cambio ogni minuto**, mentre il tempo
+scorre, per far cambiare i giocatori in pista. L'intervallo si cambia alla voce **Sirena del cambio
+ogni** (0 = mai): negli altri regolamenti è spenta, ma si può attivare in qualsiasi regolamento.
+
+**Tiri in porta**: di serie non si contano. Con la casella **Tiri in porta (in console e sul
+tabellone)** compaiono i pulsanti nella console e il conteggio su tutti i tabelloni.
 
 Si possono cambiare: numero e durata dei periodi, intervallo, decimi nell'ultimo minuto,
 supplementare (durata, quanti, giocatori in pista, pausa prima), rigori (tiratori per squadra),
 durata delle penalità (minore, maggiore, cattiva condotta), quanti giocatori possono essere
-penalizzati insieme, durata e numero dei timeout.
+penalizzati insieme, durata e numero dei timeout, sirena del cambio e tiri in porta.
 
 **Regolamenti salvati**: dai un nome (es. _Under 13_) e premi **Salva** per ritrovarlo nella
 scelta di ogni nuova partita. Le modifiche valgono per la partita in corso dopo **Applica alla
@@ -57,6 +65,7 @@ I suoni partono da soli al momento giusto:
 | **Inizio timeout** | Due segnali brevi alla chiamata del timeout |
 | **Fine timeout** | Quando i secondi del timeout finiscono |
 | **Fine intervallo** | Tre segnali brevi: le squadre tornano in pista |
+| **Sirena del cambio** | A intervalli regolari mentre il tempo scorre, se attivata nel regolamento (Bambini: ogni minuto) |
 
 - **Volume** e **audio sì/no** (tasto `M`).
 - Si può **disattivare** ogni singolo suono (es. se il palazzetto ha già la sua sirena) e

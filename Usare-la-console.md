@@ -8,11 +8,14 @@ subito sul tabellone del maxischermo.
 La schermata **Partita** ha tre colonne:
 
 - a **sinistra** la squadra di **casa**, a **destra** quella **ospite**: punteggio, pulsante
-  **GOL**, tiri in porta, timeout e penalità;
+  **GOL**, timeout e penalità (e i tiri in porta, se attivati nel regolamento);
 - al **centro** il **tempo di gioco** e, sotto, la **cronaca** della partita.
 
-In alto ci sono le schede (**Partita, Squadre, Stile, Regolamento, Audio, Backup**), lo stato del
-tabellone (aperto/chiuso), **Nuova partita…**, la **lingua della console** e la **Guida** (`F1`).
+In alto ci sono le schede (**Partita, Squadre, Stile, Regolamento, Audio, Streaming, Backup**),
+**Nuova partita…**, la **lingua della console** e la **Guida** (`F1`). A destra c'è lo stato del
+tabellone e, sotto, il **tabellone in piccolo**: mostra quello che vede il pubblico, così si capisce
+subito che è partito. Se il tabellone è chiuso compare uno schermo barrato con la scritta
+**Tabellone non aperto**.
 Accanto alle funzioni meno ovvie c'è un pulsante **?** che spiega a cosa servono.
 
 ### Lingua
@@ -60,7 +63,8 @@ Supplementari e rigori partono da soli quando servono, secondo il [regolamento](
 
 ## Tiri in porta
 
-**−** e **+** sotto ogni squadra (scorciatoia `Maiusc` + `C` / `O`).
+**−** e **+** sotto ogni squadra (scorciatoia `Maiusc` + `C` / `O`). Ci sono solo se i tiri in
+porta sono attivati nel **Regolamento**: di serie sono nascosti, nella console e sul tabellone.
 
 ## Penalità
 

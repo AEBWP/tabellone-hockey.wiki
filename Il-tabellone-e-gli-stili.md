@@ -1,11 +1,12 @@
 # Il tabellone e gli stili
 
 Il tabellone è quello che vede il pubblico sul maxischermo. Mostra **nomi, loghi e colori delle
-squadre, punteggio, tempo, periodo, tiri in porta, penalità in corso e superiorità numerica**, e
+squadre, punteggio, tempo, periodo, penalità in corso e superiorità numerica** (e, se attivati
+nel regolamento, i **tiri in porta**), e
 si aggiorna da solo a ogni azione dell'operatore. È pensato per schermi 16:9 e si adatta alla
 risoluzione del maxischermo.
 
-## I 5 stili
+## I 7 stili
 
 Lo stile si sceglie dalla scheda **Stile** della console: il cambio è **immediato**, anche a
 partita in corso, e resta per le partite successive. Ogni stile ha una piccola **demo animata**
@@ -57,6 +58,25 @@ della squadra con raggi luminosi.
 | Partita | Gol | Presentazione |
 | --- | --- | --- |
 | ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-classico.png) | ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-classico-gol.png) | ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-classico-presentazione.png) |
+
+### Palette
+
+Il vecchio tabellone a palette: cifre chiare su tessere scure che girano quando cambiano, testi
+molto grandi. Gol con le tessere che compongono la scritta una dopo l'altra.
+
+| Partita | Gol | Presentazione |
+| --- | --- | --- |
+| ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-palette.png) | ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-palette-gol.png) | ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-palette-presentazione.png) |
+
+### Essenziale
+
+Fondo nero e cifre bianche enormi, il colore delle squadre solo come fascia: si legge bene da
+lontano ed è leggero anche sui PC meno potenti. Gol con il colore della squadra che copre lo
+schermo.
+
+| Partita | Gol | Presentazione |
+| --- | --- | --- |
+| ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-essenziale.png) | ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-essenziale-gol.png) | ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-essenziale-presentazione.png) |
 
 ## Le situazioni di gioco
 
