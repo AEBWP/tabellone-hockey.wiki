@@ -6,6 +6,11 @@ No. Il programma non ha un **certificato di firma a pagamento**, quindi Windows 
 l'autore. Clicca **Ulteriori informazioni → Esegui comunque**.
 [Spiegazione completa](Avviso-di-Windows).
 
+### Posso avere il tabellone in un'altra lingua?
+
+Sì: italiano, inglese, tedesco, spagnolo e francese. La lingua del tabellone si sceglie nella
+scheda **Stile**; quella della console dal menu in alto. Sono indipendenti e restano salvate.
+
 ### Serve internet?
 
 No. Né per installarlo, né durante la partita. Internet serve solo per scaricare l'installer (o

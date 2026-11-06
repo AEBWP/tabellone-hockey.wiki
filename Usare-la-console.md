@@ -12,8 +12,17 @@ La schermata **Partita** ha tre colonne:
 - al **centro** il **tempo di gioco** e, sotto, la **cronaca** della partita.
 
 In alto ci sono le schede (**Partita, Squadre, Stile, Regolamento, Audio, Backup**), lo stato del
-tabellone (aperto/chiuso), **Nuova partita…** e la **Guida** (`F1`). Accanto alle funzioni meno
-ovvie c'è un pulsante **?** che spiega a cosa servono.
+tabellone (aperto/chiuso), **Nuova partita…**, la **lingua della console** e la **Guida** (`F1`).
+Accanto alle funzioni meno ovvie c'è un pulsante **?** che spiega a cosa servono.
+
+### Lingua
+
+La console può essere in **italiano, inglese, tedesco, spagnolo o francese**: si sceglie dal menu
+in alto (c'è anche nella finestra di scelta degli schermi) e resta salvata. La lingua del
+**tabellone** è separata e si sceglie nella scheda **Stile**: così, per esempio, l'operatore può
+usare la console in italiano mentre il pubblico legge il tabellone in inglese.
+
+![Console in inglese](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/console-inglese.png)
 
 ## Prima della partita
 

@@ -45,6 +45,7 @@ televisore) in un tabellone da palazzetto:
 | 🚨 **Penalità** | Minore, doppia minore, maggiore e cattiva condotta, con coda dei penalizzati e fine anticipata quando la squadra in superiorità segna. |
 | 🥅 **Gol** | Animazione a tutto schermo con il logo della squadra; correzioni del punteggio senza animazione. |
 | 🎨 **5 stili grafici** | Arena, Broadcast, Ghiaccio, Retrò e Classico, cambiabili anche a partita in corso. |
+| 🌍 **5 lingue** | Italiano, inglese, tedesco, spagnolo e francese, scelte separatamente per il tabellone e per la console. |
 | 📋 **Regolamenti** | Senior, Senior playoff, Giovanili, Amatori, oppure regole personalizzate e salvabili. |
 | 🛡️ **Squadre e loghi** | Archivio delle squadre con nome, sigla, colore e logo. |
 | 🔊 **Sirene** | Sirena del gol e segnali di fine periodo, timeout e intervallo; si possono usare anche registrazioni proprie. |

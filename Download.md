@@ -1,7 +1,7 @@
 # Download
 
 <p align="center">
-  <a href="https://github.com/AEBWP/tabellone-hockey/releases/download/v0.9.6/Tabellone-Hockey-0.9.6-installazione.exe"><b>⬇️ Scarica il Tabellone Hockey 0.9.6 per Windows</b></a><br>
+  <a href="https://github.com/AEBWP/tabellone-hockey/releases/download/v0.9.7/Tabellone-Hockey-0.9.7-installazione.exe"><b>⬇️ Scarica il Tabellone Hockey 0.9.7 per Windows</b></a><br>
   <sub>Windows 10 / 11 · 64 bit · circa 116 MB · ultima versione</sub>
 </p>
 
@@ -17,7 +17,8 @@
 
 | Versione | Data | Stato | Download | Novità principali |
 | --- | --- | --- | --- | --- |
-| **0.9.6** | 5 nov 2026 | 🟢 **Ultima** · beta | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v0.9.6/Tabellone-Hockey-0.9.6-installazione.exe) | Comandi bloccati prima del via, sirene più realistiche, suoni personalizzati · [note](https://github.com/AEBWP/tabellone-hockey/releases/tag/v0.9.6) |
+| **0.9.7** | 6 nov 2026 | 🟢 **Ultima** · beta | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v0.9.7/Tabellone-Hockey-0.9.7-installazione.exe) | Tabellone e console in 5 lingue (italiano, inglese, tedesco, spagnolo, francese), animazioni più fluide anche senza scheda grafica, "VS" centrato · [note](https://github.com/AEBWP/tabellone-hockey/releases/tag/v0.9.7) |
+| 0.9.6 | 5 nov 2026 | beta | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v0.9.6/Tabellone-Hockey-0.9.6-installazione.exe) | Comandi bloccati prima del via, sirene più realistiche, suoni personalizzati · [note](https://github.com/AEBWP/tabellone-hockey/releases/tag/v0.9.6) |
 | 0.9.5 | 5 nov 2026 | beta | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v0.9.5/Tabellone-Hockey-0.9.5-installazione.exe) | Nuova icona, versione nel nome del file, nuova finestra di chiusura · [note](https://github.com/AEBWP/tabellone-hockey/releases/tag/v0.9.5) |
 | 0.9.4 | 5 nov 2026 | beta | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v0.9.4/Tabellone-Hockey-installazione.exe) | Stili Ghiaccio e Retrò · [note](https://github.com/AEBWP/tabellone-hockey/releases/tag/v0.9.4) |
 | 0.9.3 | 5 nov 2026 | beta | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v0.9.3/Tabellone-Hockey-installazione.exe) | Stili Arena e Broadcast, scelta dello stile, presentazione "A VS B", nascondi loghi · [note](https://github.com/AEBWP/tabellone-hockey/releases/tag/v0.9.3) |
@@ -41,7 +42,7 @@ Ogni versione ha un file `SHA256SUMS.txt` con l'"impronta" dell'installer, per c
 file scaricato sia integro. In Windows (PowerShell):
 
 ```powershell
-Get-FileHash .\Tabellone-Hockey-0.9.6-installazione.exe -Algorithm SHA256
+Get-FileHash .\Tabellone-Hockey-0.9.7-installazione.exe -Algorithm SHA256
 ```
 
 Il codice mostrato deve essere uguale a quello del file `SHA256SUMS.txt` della stessa versione.

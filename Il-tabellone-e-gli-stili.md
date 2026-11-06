@@ -75,6 +75,21 @@ Finché il tempo non parte, il tabellone mostra la presentazione **"squadra A VS
 una grafica diversa per ogni stile. Premendo **▶ Avvia partita** il tabellone passa con
 un'animazione alla grafica di gioco.
 
+## Lingua del tabellone
+
+Le scritte del tabellone (periodi, gol, penalità, timeout, superiorità…) possono essere in
+**italiano, inglese, tedesco, spagnolo o francese**, con i termini usati dall'hockey di ogni paese
+(per esempio *1. DRITTEL* in tedesco, *1ER TIERS* in francese, *POWER PLAY* in inglese). In
+italiano restano le parole di sempre, come **GOAL** e **VS**.
+
+La lingua si sceglie nella scheda **Stile** della console, alla voce **Lingua del tabellone**: il
+cambio è immediato, resta salvato ed è **indipendente dalla lingua della console** (per esempio
+console in italiano e tabellone in inglese per un torneo internazionale).
+
+| English | Deutsch | Español | Français |
+| --- | --- | --- | --- |
+| ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-arena-en.png) | ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-arena-de.png) | ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-arena-es.png) | ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-arena-fr.png) |
+
 ## Loghi
 
 Se le squadre hanno un logo (scheda **Squadre**), compare accanto al nome e nell'animazione del
