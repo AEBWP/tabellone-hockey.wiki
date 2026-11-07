@@ -55,8 +55,26 @@ partita**. Dopo il via tutto è libero, anche a tempo fermo e durante il timeout
 
 ### Ho premuto GOL per sbaglio
 
-**↶ Annulla** nella cronaca (o `Ctrl` + `Z`). Per correggere il punteggio senza animazione usa
-**−1 / +1**.
+Premi **−1** sotto il punteggio di quella squadra: il gol sparisce anche dalla cronaca. Le
+correzioni **−1 / +1** non fanno partire animazione e sirena.
+
+### Il gol è arrivato sulla sirena e il tempo è già a zero
+
+Nell'intervallo, prima del via di un periodo e a fine partita **GOL** e le frecce sono
+disattivati, come **Chiama timeout**: il gol non può finire per sbaglio nel periodo successivo.
+Aggiungilo con **+1**. Il risultato si ricalcola da solo come da regolamento: se il gol rompe la
+parità che aveva fatto partire il supplementare (o i rigori, se non ancora iniziati), la partita
+risulta finita al 3° tempo.
+
+### L'arbitro ha annullato un gol
+
+Premi **−1** sotto il punteggio di quella squadra. Come da regolamento:
+
+- se il gol era in **superiorità numerica**, la penalità che aveva chiuso **riprende con il tempo
+  che mancava** (compare un breve avviso);
+- se era il gol decisivo del **supplementare**, la partita si riapre e si riprende a giocare;
+- se a fine partita il risultato torna in **parità**, partono supplementare o rigori secondo il
+  regolamento.
 
 ### Il cronometro ufficiale e quello del tabellone non coincidono
 

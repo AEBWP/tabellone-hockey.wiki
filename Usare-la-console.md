@@ -48,7 +48,9 @@ Prima del via si possono preparare [squadre, regolamento e stile](Squadre-regola
   mostra i **decimi di secondo**.
 - A zero il periodo finisce da solo: suona la sirena, parte l'**intervallo** con il suo conto
   alla rovescia e poi il periodo successivo è pronto. **Termina intervallo** lo chiude prima.
-- **Correggi tempo…**: imposta il tempo esatto se il cronometro ufficiale è diverso.
+- **Correggi tempo…**: imposta il tempo esatto se il cronometro ufficiale è diverso. Il tempo non si
+  ferma mentre correggi: il valore nuovo vale da quando premi **Imposta tempo**. Se premi senza aver
+  cambiato nulla, il tempo resta quello che è.
 - **Fine periodo**: porta il tempo a zero e passa all'intervallo (se il cronometro non era
   sincronizzato).
 - **Fine partita**: chiude la partita con il punteggio attuale e mostra "FINALE".
@@ -74,9 +76,14 @@ sempre rovesciate rispetto alla console.
 
 - **GOL** (o freccia `←` per la squadra a sinistra, `→` per quella a destra): registra il gol nella cronaca, fa
   partire l'**animazione sul tabellone** e la **sirena**. Se la squadra era in superiorità
-  numerica, chiude da sola la penalità minore dell'avversario.
-- **−1 / +1**: **correzioni** del punteggio, **senza animazione** e senza effetti sulle penalità.
-  Utili quando l'arbitro annulla o convalida un gol dopo una verifica, anche durante un timeout.
+  numerica, chiude da sola la penalità minore dell'avversario. Si può premere solo a gioco in
+  corso (anche a tempo fermo): nell'intervallo, prima del via di un periodo e a fine partita è
+  disattivato.
+- **−1 / +1**: **correzioni** del punteggio, **senza animazione** e senza effetti sulle penalità,
+  sempre disponibili. Utili quando l'arbitro annulla o convalida un gol dopo una verifica, o per un
+  gol premuto per sbaglio: **−1** lo toglie anche dalla cronaca. Se il gol tolto era in superiorità
+  numerica, la penalità che aveva chiuso riprende con il tempo che mancava; se cambia chi ha vinto
+  (gol del supplementare annullato, gol sulla sirena convalidato), la partita segue il regolamento.
 
 ## Tiri in porta
 
@@ -103,10 +110,16 @@ norma). Si chiude da solo oppure con **Termina**. Il numero tra parentesi indica
 restano alla squadra. **↺** accanto restituisce un timeout chiamato per sbaglio (e, se è ancora in
 corso, lo chiude; il tempo resta fermo).
 
-## Cronaca e annulla
+## Cronaca e correzioni
 
-La **cronaca** al centro elenca gol e penalità con periodo e minuto. Il pulsante **↶ Annulla**
-(o `Ctrl` + `Z`) annulla l'ultima azione, per esempio un gol premuto per sbaglio.
+La **cronaca** al centro elenca gol e penalità con periodo e minuto. Non c'è un "annulla": ogni
+azione ha la sua correzione, sempre disponibile:
+
+- gol: **−1** (toglie il gol anche dalla cronaca);
+- tiri in porta: **−**;
+- penalità: **✕**;
+- timeout: **↺**;
+- rigori: **↺** accanto a **Rigore: gol** / **Sbagliato** toglie l'ultimo tiro di quella squadra.
 
 ## Scorciatoie da tastiera
 
@@ -117,7 +130,6 @@ La **cronaca** al centro elenca gol e penalità con periodo e minuto. Il pulsant
 | `→` | Gol della squadra a destra |
 | `Maiusc` + `←` | Tiro in porta squadra a sinistra |
 | `Maiusc` + `→` | Tiro in porta squadra a destra |
-| `Ctrl` + `Z` | Annulla l'ultima azione |
 | `M` | Audio sì / no |
 | `F1` | Apri / chiudi la guida |
 
