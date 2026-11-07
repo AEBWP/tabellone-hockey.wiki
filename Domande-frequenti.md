@@ -27,6 +27,18 @@ Premi **Schermi…** in cima alla console, poi **Mostra il numero su ogni scherm
 è quale, e scegli di nuovo. Il maxischermo deve essere collegato in modalità **Estendi**
 (`Windows` + `P`) e acceso **prima** di aprire il programma.
 
+### Posso mostrare il tabellone su più schermi?
+
+Sì. Premi **Schermi…** e, nella parte **Tabellone**, spunta tutti gli schermi che vuoi (maxischermo,
+televisori, proiettore): il tabellone è identico su tutti e si apre e si chiude insieme dalla
+console. La console resta su un solo schermo.
+
+### Il PC può andare in standby durante la partita?
+
+No: finché il programma è aperto Windows non va in standby e lo schermo non si spegne. Anche chi
+segue lo [streaming](Streaming) dal telefono non vede lo schermo spegnersi mentre la partita è in
+corso.
+
 ### Il tabellone non è a schermo intero
 
 Con un solo schermo collegato il tabellone si apre in una finestra normale (comodo per le prove).

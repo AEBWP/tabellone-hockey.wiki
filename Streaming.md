@@ -52,6 +52,9 @@ della tua società; con **Usa il logo del programma** torni a quello predefinito
 
 ## Da sapere
 
+- Mentre la partita è in corso, il telefono o il computer di chi guarda **non va in standby** e lo
+  schermo resta acceso (con i browser recenti: Chrome, Edge, Safari 16.4 o successivo).
+
 - **Link e QR code non cambiano**: sono legati al nome, e il nome a una chiave segreta salvata
   solo sul PC della console. Finché non cambi nome, puoi stamparli una volta e riusarli per tutte
   le partite.

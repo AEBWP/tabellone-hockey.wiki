@@ -1,7 +1,7 @@
 # Download
 
 <p align="center">
-  <a href="https://github.com/AEBWP/tabellone-hockey/releases/download/v0.9.9/Tabellone-Hockey-0.9.9-installazione.exe"><b>⬇️ Scarica il Tabellone Hockey 0.9.9 per Windows</b></a><br>
+  <a href="https://github.com/AEBWP/tabellone-hockey/releases/download/v0.9.10/Tabellone-Hockey-0.9.10-installazione.exe"><b>⬇️ Scarica il Tabellone Hockey 0.9.10 per Windows</b></a><br>
   <sub>Windows 10 / 11 · 64 bit · circa 116 MB · ultima versione</sub>
 </p>
 
@@ -17,7 +17,8 @@
 
 | Versione | Data | Stato | Download | Novità principali |
 | --- | --- | --- | --- | --- |
-| **0.9.9** | 6 nov 2026 | 🟢 **Ultima** · beta | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v0.9.9/Tabellone-Hockey-0.9.9-installazione.exe) | Stili Palette ed Essenziale, regolamento Bambini con sirena del cambio, tiri in porta facoltativi, tabellone in piccolo nella console · [note](https://github.com/AEBWP/tabellone-hockey/releases/tag/v0.9.9) |
+| **0.9.10** | 7 nov 2026 | 🟢 **Ultima** · beta | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v0.9.10/Tabellone-Hockey-0.9.10-installazione.exe) | Tabellone su più schermi insieme, niente standby (anche nella versione da browser e nello streaming) · [note](https://github.com/AEBWP/tabellone-hockey/releases/tag/v0.9.10) |
+| 0.9.9 | 6 nov 2026 | beta | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v0.9.9/Tabellone-Hockey-0.9.9-installazione.exe) | Stili Palette ed Essenziale, regolamento Bambini con sirena del cambio, tiri in porta facoltativi, tabellone in piccolo nella console · [note](https://github.com/AEBWP/tabellone-hockey/releases/tag/v0.9.9) |
 | 0.9.8 | 6 nov 2026 | beta | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v0.9.8/Tabellone-Hockey-0.9.8-installazione.exe) | Streaming su internet: link e QR code fissi del palaghiaccio, partita in tempo reale dal telefono, anteprima nella console · [note](https://github.com/AEBWP/tabellone-hockey/releases/tag/v0.9.8) |
 | 0.9.7 | 6 nov 2026 | beta | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v0.9.7/Tabellone-Hockey-0.9.7-installazione.exe) | Tabellone e console in 5 lingue (italiano, inglese, tedesco, spagnolo, francese), animazioni più fluide anche senza scheda grafica, "VS" centrato · [note](https://github.com/AEBWP/tabellone-hockey/releases/tag/v0.9.7) |
 | 0.9.6 | 5 nov 2026 | beta | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v0.9.6/Tabellone-Hockey-0.9.6-installazione.exe) | Comandi bloccati prima del via, sirene più realistiche, suoni personalizzati · [note](https://github.com/AEBWP/tabellone-hockey/releases/tag/v0.9.6) |

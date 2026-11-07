@@ -31,13 +31,17 @@ apre il programma.
 2. Premi **Mostra il numero su ogni schermo**: su ogni schermo compare un numero grande, così
    capisci quale è quale.
 3. Scegli lo schermo della **Console** (il monitor del PC) e quello del **Tabellone** (il
-   maxischermo).
+   maxischermo). Per il tabellone puoi spuntare **anche più schermi** (per esempio maxischermo e
+   un televisore in tribuna): il tabellone è **identico su tutti**.
 4. Lascia la spunta **Ricorda la scelta** e premi **Avvia il tabellone**.
 
-Il tabellone si apre **a schermo intero** sul maxischermo, senza barre né cornici. Si può
+Il tabellone si apre **a schermo intero** su ogni schermo scelto, senza barre né cornici. Si può
 chiudere **solo dalla console** (pulsante **Chiudi tabellone**), così nessuno lo chiude per
 sbaglio. La scelta degli schermi si cambia in qualsiasi momento con il pulsante **Schermi…** in
-cima alla console.
+cima alla console. Se uno degli schermi del tabellone viene scollegato, il tabellone resta sugli
+altri e torna appena lo si ricollega.
+
+Finché il programma è aperto **il PC non va in standby** e lo schermo non si spegne.
 
 > Con **un solo schermo** il tabellone si apre in una finestra normale: comodo per provare il
 > programma a casa.
