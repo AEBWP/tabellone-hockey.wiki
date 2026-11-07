@@ -18,9 +18,8 @@
   <a href="Installazione">Come si installa</a>
 </p>
 
-> 🧪 **Il progetto è in beta** (versioni 0.9.x): funziona ed è usabile, ma non abbiamo ancora
-> raggiunto la **versione 1.0**, che arriverà dopo le prove sul campo al palaghiaccio. Segnalazioni
-> e suggerimenti sono benvenuti nella sezione
+> ✅ **Versione 1.0**: il programma è stabile e pronto per le partite. Segnalazioni e
+> suggerimenti sono benvenuti nella sezione
 > [Issues](https://github.com/AEBWP/tabellone-hockey/issues).
 
 ![Il tabellone sul maxischermo (stile Arena)](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-arena.png)

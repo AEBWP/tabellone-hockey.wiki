@@ -87,10 +87,11 @@ installa e riapre in circa un minuto, con i dati intatti. Dettagli in
 Con le versioni fino alla 0.9.10: scarica la versione nuova dalla pagina [Download](Download) ed
 eseguila, una volta sola. I dati restano.
 
-### Perché le versioni sono 0.9.x?
+### Cos'erano le versioni 0.9.x?
 
-Il progetto è in **beta**: funziona, ma la **versione 1.0** arriverà dopo le prove sul campo al
-palaghiaccio.
+Erano le versioni **beta**, prima della **1.0.0**, la prima versione stabile. Chi le ha installate
+riceve gli aggiornamenti da solo (dalla 0.9.11) oppure installa la versione nuova sopra la vecchia:
+i dati restano.
 
 ### Ho trovato un problema o ho un'idea
 

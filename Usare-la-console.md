@@ -7,12 +7,13 @@ subito sul tabellone del maxischermo.
 
 La schermata **Partita** ha tre colonne:
 
-- a **sinistra** la squadra di **casa**, a **destra** quella **ospite**: punteggio, pulsante
-  **GOL**, timeout e penalità (e i tiri in porta, se attivati nel regolamento);
+- a **sinistra** la squadra di **casa**, a **destra** quella **ospite** (si scambiano con
+  **⇄ Inverti squadre**): punteggio, pulsante **GOL**, timeout e penalità (e i tiri in porta, se
+  attivati nel regolamento);
 - al **centro** il **tempo di gioco** e, sotto, la **cronaca** della partita.
 
 In alto ci sono le schede (**Partita, Squadre, Stile, Regolamento, Audio, Streaming, Backup**),
-**Nuova partita…**, la **lingua della console** e la **Guida** (`F1`). A destra c'è lo stato del
+**Nuova partita**, la **lingua della console** e la **Guida** (`F1`). A destra c'è lo stato del
 tabellone e, sotto, il **tabellone in piccolo**: mostra quello che vede il pubblico, così si capisce
 subito che è partito. Se il tabellone è chiuso compare uno schermo barrato con la scritta
 **Tabellone non aperto**.
@@ -41,7 +42,8 @@ Prima del via si possono preparare [squadre, regolamento e stile](Squadre-regola
 ## Il tempo
 
 - **▶ Avvia partita / ▶ Avvia tempo** e **■ Ferma tempo**: pulsante grande al centro oppure
-  **barra spaziatrice**.
+  **barra spaziatrice**. La barra spaziatrice fa sempre quello che fa il pulsante grande: anche
+  **Termina intervallo** e, a fine partita, **Nuova partita**.
 - Il tempo è sempre preciso: è calcolato dall'orologio del PC, non "a scatti". Nell'ultimo minuto
   mostra i **decimi di secondo**.
 - A zero il periodo finisce da solo: suona la sirena, parte l'**intervallo** con il suo conto
@@ -53,9 +55,24 @@ Prima del via si possono preparare [squadre, regolamento e stile](Squadre-regola
 
 Supplementari e rigori partono da soli quando servono, secondo il [regolamento](Squadre-regolamento-audio-e-backup#regolamento).
 
+## Inverti squadre
+
+Il pulsante **⇄ Inverti squadre** sopra il tempo scambia i lati delle squadre: in console, nel
+tabellone in piccolo e su **tutti i tabelloni**. Punti, penalità e timeout restano a ogni squadra.
+Serve quando le squadre cambiano campo, così chi guarda vede ogni squadra dal lato in cui gioca.
+Le frecce **←** e **→** seguono i lati: **←** segna sempre per la squadra che vedi a sinistra.
+
+Con la voce **Cambio campo a ogni periodo** del [regolamento](Squadre-regolamento-audio-e-backup#regolamento)
+lo scambio avviene da solo **a fine periodo**, all'inizio dell'intervallo (non a fine partita).
+
+I tabelloni girati verso la console, cioè alle tue spalle o sopra di te e rivolti verso il
+pubblico di fronte, si possono impostare come **Specchiati** nella
+[scelta degli schermi](Installazione#primo-avvio-scegliere-gli-schermi): lì destra e sinistra sono
+sempre rovesciate rispetto alla console.
+
 ## Gol e punteggio
 
-- **GOL** (o tasto `C` per la casa, `O` per gli ospiti): registra il gol nella cronaca, fa
+- **GOL** (o freccia `←` per la squadra a sinistra, `→` per quella a destra): registra il gol nella cronaca, fa
   partire l'**animazione sul tabellone** e la **sirena**. Se la squadra era in superiorità
   numerica, chiude da sola la penalità minore dell'avversario.
 - **−1 / +1**: **correzioni** del punteggio, **senza animazione** e senza effetti sulle penalità.
@@ -63,7 +80,7 @@ Supplementari e rigori partono da soli quando servono, secondo il [regolamento](
 
 ## Tiri in porta
 
-**−** e **+** sotto ogni squadra (scorciatoia `Maiusc` + `C` / `O`). Ci sono solo se i tiri in
+**−** e **+** sotto ogni squadra (scorciatoia `Maiusc` + `←` / `→`). Ci sono solo se i tiri in
 porta sono attivati nel **Regolamento**: di serie sono nascosti, nella console e sul tabellone.
 
 ## Penalità
@@ -83,7 +100,8 @@ da soli. Il tabellone mostra la **superiorità numerica** (es. 5 contro 4).
 
 **Chiama timeout** ferma il tempo e mostra sul tabellone il conto alla rovescia (30 secondi di
 norma). Si chiude da solo oppure con **Termina**. Il numero tra parentesi indica quanti timeout
-restano alla squadra.
+restano alla squadra. **↺** accanto restituisce un timeout chiamato per sbaglio (e, se è ancora in
+corso, lo chiude; il tempo resta fermo).
 
 ## Cronaca e annulla
 
@@ -94,11 +112,11 @@ La **cronaca** al centro elenca gol e penalità con periodo e minuto. Il pulsant
 
 | Tasto | Azione |
 | --- | --- |
-| `Spazio` | Avvia / ferma il tempo |
-| `C` | Gol squadra di casa |
-| `O` | Gol squadra ospite |
-| `Maiusc` + `C` | Tiro in porta casa |
-| `Maiusc` + `O` | Tiro in porta ospiti |
+| `Spazio` | Avvia / ferma il tempo (sempre il pulsante grande al centro) |
+| `←` | Gol della squadra a sinistra |
+| `→` | Gol della squadra a destra |
+| `Maiusc` + `←` | Tiro in porta squadra a sinistra |
+| `Maiusc` + `→` | Tiro in porta squadra a destra |
 | `Ctrl` + `Z` | Annulla l'ultima azione |
 | `M` | Audio sì / no |
 | `F1` | Apri / chiudi la guida |
@@ -107,7 +125,7 @@ La **cronaca** al centro elenca gol e penalità con periodo e minuto. Il pulsant
 
 ## Nuova partita
 
-**Nuova partita…** in alto a destra: azzera punteggio, tempo e penalità e permette di scegliere
+**Nuova partita** in alto a sinistra: azzera punteggio, tempo e penalità e permette di scegliere
 il regolamento. Squadre e stile restano quelli impostati.
 
 ## Chiudere il programma

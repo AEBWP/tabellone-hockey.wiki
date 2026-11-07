@@ -1,13 +1,12 @@
 # Download
 
 <p align="center">
-  <a href="https://github.com/AEBWP/tabellone-hockey/releases/download/v0.9.11/Tabellone-Hockey-0.9.11-installazione.exe"><b>⬇️ Scarica il Tabellone Hockey 0.9.11 per Windows</b></a><br>
+  <a href="https://github.com/AEBWP/tabellone-hockey/releases/download/v1.0.0/Tabellone-Hockey-1.0.0-installazione.exe"><b>⬇️ Scarica il Tabellone Hockey 1.0.0 per Windows</b></a><br>
   <sub>Windows 10 / 11 · 64 bit · circa 116 MB · ultima versione</sub>
 </p>
 
-> 🧪 **Versioni beta.** Tutte le versioni 0.9.x sono **beta**: il programma funziona ed è
-> usabile, ma la **versione 1.0** arriverà dopo le prove sul campo al palaghiaccio. Consigliamo
-> sempre l'ultima versione.
+> ✅ **Dalla 1.0.0 il programma è stabile.** Le versioni 0.9.x erano le **beta**. Consigliamo
+> sempre l'ultima versione: dalla 0.9.11 in poi il programma si aggiorna da solo.
 
 > 🛡️ **Al primo avvio Windows mostra l'avviso "PC protetto da Windows".** È normale: il
 > programma non ha un certificato di firma a pagamento. Basta premere **Ulteriori informazioni →
@@ -17,7 +16,8 @@
 
 | Versione | Data | Stato | Download | Novità principali |
 | --- | --- | --- | --- | --- |
-| **0.9.11** | 7 nov 2026 | 🟢 **Ultima** · beta | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v0.9.11/Tabellone-Hockey-0.9.11-installazione.exe) | Aggiornamento automatico: il pulsante **⬆ Aggiorna** nella console scarica e installa le versioni nuove · [note](https://github.com/AEBWP/tabellone-hockey/releases/tag/v0.9.11) |
+| **1.0.0** | 7 nov 2026 | 🟢 **Ultima** · stabile | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v1.0.0/Tabellone-Hockey-1.0.0-installazione.exe) | Prima versione stabile: **Inverti squadre**, tabelloni specchiati, cambio campo automatico, gol con le frecce **←** **→**, ripristino del timeout · [note](https://github.com/AEBWP/tabellone-hockey/releases/tag/v1.0.0) |
+| 0.9.11 | 7 nov 2026 | beta | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v0.9.11/Tabellone-Hockey-0.9.11-installazione.exe) | Aggiornamento automatico: il pulsante **⬆ Aggiorna** nella console scarica e installa le versioni nuove · [note](https://github.com/AEBWP/tabellone-hockey/releases/tag/v0.9.11) |
 | 0.9.10 | 7 nov 2026 | beta | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v0.9.10/Tabellone-Hockey-0.9.10-installazione.exe) | Tabellone su più schermi insieme, niente standby (anche nella versione da browser e nello streaming) · [note](https://github.com/AEBWP/tabellone-hockey/releases/tag/v0.9.10) |
 | 0.9.9 | 6 nov 2026 | beta | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v0.9.9/Tabellone-Hockey-0.9.9-installazione.exe) | Stili Palette ed Essenziale, regolamento Bambini con sirena del cambio, tiri in porta facoltativi, tabellone in piccolo nella console · [note](https://github.com/AEBWP/tabellone-hockey/releases/tag/v0.9.9) |
 | 0.9.8 | 6 nov 2026 | beta | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v0.9.8/Tabellone-Hockey-0.9.8-installazione.exe) | Streaming su internet: link e QR code fissi del palaghiaccio, partita in tempo reale dal telefono, anteprima nella console · [note](https://github.com/AEBWP/tabellone-hockey/releases/tag/v0.9.8) |

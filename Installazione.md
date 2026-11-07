@@ -33,7 +33,13 @@ apre il programma.
 3. Scegli lo schermo della **Console** (il monitor del PC) e quello del **Tabellone** (il
    maxischermo). Per il tabellone puoi spuntare **anche più schermi** (per esempio maxischermo e
    un televisore in tribuna): il tabellone è **identico su tutti**.
-4. Lascia la spunta **Ricorda la scelta** e premi **Avvia il tabellone**.
+4. Premi **Avanti**: per ogni schermo del tabellone scegli la **posizione rispetto al
+   pubblico**. **Come la console** se lo schermo è davanti a te, dall'altra parte del campo;
+   **Specchiato** se è alle tue spalle o sopra di te, girato verso il pubblico di fronte. Così la
+   squadra che il pubblico vede giocare a sinistra è a sinistra anche sul tabellone.
+5. Lascia la spunta **Ricorda la scelta** e premi **Avvia il tabellone**.
+
+![Posizione rispetto al pubblico](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/scelta-schermi-posizione.png)
 
 Il tabellone si apre **a schermo intero** su ogni schermo scelto, senza barre né cornici. Si può
 chiudere **solo dalla console** (pulsante **Chiudi tabellone**), così nessuno lo chiude per

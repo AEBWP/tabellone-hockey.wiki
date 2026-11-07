@@ -40,6 +40,10 @@ Nel regolamento **Bambini** suona anche la **sirena del cambio ogni minuto**, me
 scorre, per far cambiare i giocatori in pista. L'intervallo si cambia alla voce **Sirena del cambio
 ogni** (0 = mai): negli altri regolamenti è spenta, ma si può attivare in qualsiasi regolamento.
 
+**Cambio campo a ogni periodo**: le squadre si scambiano i lati da sole a fine periodo, in
+console e su tutti i tabelloni (vedi [Inverti squadre](Usare-la-console#inverti-squadre)). Di
+serie è spento.
+
 **Tiri in porta**: di serie non si contano. Con la casella **Tiri in porta (in console e sul
 tabellone)** compaiono i pulsanti nella console e il conteggio su tutti i tabelloni.
 

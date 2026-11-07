@@ -23,4 +23,4 @@
 
 ---
 
-🧪 _Versione beta (0.9.x)_
+✅ _Versione 1.0_
