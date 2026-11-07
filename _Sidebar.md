@@ -5,6 +5,7 @@
 - [Download e versioni](Download)
 - [Installazione](Installazione)
 - [Avviso di Windows](Avviso-di-Windows)
+- [Aggiornamenti](Aggiornamenti)
 
 **Guida**
 

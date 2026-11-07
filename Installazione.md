@@ -48,9 +48,13 @@ Finché il programma è aperto **il PC non va in standby** e lo schermo non si s
 
 ## Aggiornare a una versione nuova
 
-Scarica la nuova versione dalla pagina [Download](Download) ed eseguila: sostituisce quella
-installata e **mantiene partita, squadre, loghi, regolamenti e impostazioni**. Non serve
-disinstallare prima. Se il programma è aperto, l'installazione lo chiude da sola.
+Dalla versione 0.9.11 il programma **si aggiorna da solo**: quando c'è una versione nuova, nella
+console compare il pulsante **⬆ Aggiorna** e basta cliccarlo. Vedi [Aggiornamenti](Aggiornamenti).
+
+Si può sempre anche aggiornare a mano: scarica la nuova versione dalla pagina [Download](Download)
+ed eseguila. Sostituisce quella installata e **mantiene partita, squadre, loghi, regolamenti e
+impostazioni**. Non serve disinstallare prima. Se il programma è aperto, l'installazione lo
+chiude da sola.
 
 ## Dove sono i dati
 

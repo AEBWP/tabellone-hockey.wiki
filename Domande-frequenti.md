@@ -79,7 +79,13 @@ sull'altro PC.
 
 ### Come aggiorno il programma?
 
-Scarica la versione nuova dalla pagina [Download](Download) ed eseguila: i dati restano.
+Dalla versione 0.9.11 **da solo**: quando c'è una versione nuova, nella console accanto al numero
+di versione compare il pulsante verde **⬆ Aggiorna**. Un clic e il programma si scarica,
+installa e riapre in circa un minuto, con i dati intatti. Dettagli in
+[Aggiornamenti](Aggiornamenti).
+
+Con le versioni fino alla 0.9.10: scarica la versione nuova dalla pagina [Download](Download) ed
+eseguila, una volta sola. I dati restano.
 
 ### Perché le versioni sono 0.9.x?
 
