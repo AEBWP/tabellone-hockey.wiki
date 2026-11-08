@@ -7,7 +7,7 @@ da scaricare a mano.
 
 ## Come funziona
 
-1. Una ventina di secondi dopo l'avvio, e poi ogni 6 ore, il programma controlla su GitHub se
+1. Appena il programma si apre, e poi ogni 6 ore, il programma controlla su GitHub se
    c'è una versione più recente. Serve internet; senza, non succede niente e il programma
    funziona come sempre.
 2. Se c'è una versione nuova, in alto a sinistra nella console, accanto al numero di versione,
