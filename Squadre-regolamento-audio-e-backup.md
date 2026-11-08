@@ -35,10 +35,23 @@ Si parte da un regolamento predefinito e si può modificare ogni voce:
 | **Giovanili** | 3 × 15′ | 10′ | no | no |
 | **Amatori / allenamento** | 3 × 15′ | 5′ | no | no |
 | **Bambini** | 3 × 12′ | 3′ | no | no |
+| **Torneo Giovanile** | 1 cronometro da 21′ | no | no | no |
 
 Nel regolamento **Bambini** suona anche la **sirena del cambio ogni minuto**, mentre il tempo
 scorre, per far cambiare i giocatori in pista. L'intervallo si cambia alla voce **Sirena del cambio
 ogni** (0 = mai): negli altri regolamenti è spenta, ma si può attivare in qualsiasi regolamento.
+
+### Torneo Giovanile
+
+Per i tornei dei più piccoli, con più partite in contemporanea sulla stessa pista divisa in campi:
+**un unico cronometro vale per tutti i campi**. Non ci sono punti, periodi, penalità o timeout: la
+console e il tabellone mostrano solo il tempo. Quando viene fermato si ferma per tutti, a zero
+suona la sirena e con **Nuovo cronometro** (o la barra spaziatrice) si riparte.
+
+La durata si cambia alla voce **Durata del cronometro**. Di serie sono 21 minuti con la sirena del
+cambio ogni minuto, come nell'attività promozionale FISG (Comitato Veneto, Under 7 e Under 9): si
+gioca senza punteggio né classifica, con cambi volanti al suono della sirena. La casella **Solo
+cronometro** attiva lo stesso funzionamento in qualsiasi regolamento.
 
 **Cambio campo a ogni periodo**: le squadre si scambiano i lati da sole a fine periodo, in
 console e su tutti i tabelloni (vedi [Inverti squadre](Usare-la-console#inverti-squadre)). Di
@@ -52,9 +65,17 @@ supplementare (durata, quanti, giocatori in pista, pausa prima), rigori (tirator
 durata delle penalità (minore, maggiore, cattiva condotta), quanti giocatori possono essere
 penalizzati insieme, durata e numero dei timeout, sirena del cambio e tiri in porta.
 
-**Regolamenti salvati**: dai un nome (es. _Under 13_) e premi **Salva** per ritrovarlo nella
-scelta di ogni nuova partita. Le modifiche valgono per la partita in corso dopo **Applica alla
-partita**.
+**I tuoi regolamenti**: nel riquadro **Regolamenti** ci sono tutti, anche quelli già pronti, e
+ogni palaghiaccio può tenere solo quelli che usa.
+
+- **✎** apre un regolamento: cambi le voci e premi **Salva modifiche**, oppure **Salva come nuovo**
+  per tenerlo anche com'era.
+- **Nuovo regolamento**: dai un nome (es. _Under 13_) e premi **Salva**.
+- **✕** cancella un regolamento. Se cancelli uno di quelli già pronti, **Ripristina i predefiniti
+  cancellati** lo rimette.
+
+I regolamenti si ritrovano nella scelta di ogni nuova partita. Le modifiche valgono per la partita
+in corso dopo **Applica alla partita**.
 
 ## Audio
 
@@ -69,7 +90,7 @@ I suoni partono da soli al momento giusto:
 | **Inizio timeout** | Due segnali brevi alla chiamata del timeout |
 | **Fine timeout** | Quando i secondi del timeout finiscono |
 | **Fine intervallo** | Tre segnali brevi: le squadre tornano in pista |
-| **Sirena del cambio** | A intervalli regolari mentre il tempo scorre, se attivata nel regolamento (Bambini: ogni minuto) |
+| **Sirena del cambio** | A intervalli regolari mentre il tempo scorre, se attivata nel regolamento (Bambini e Torneo Giovanile: ogni minuto) |
 
 - **Volume** e **audio sì/no** (tasto `M`).
 - Si può **disattivare** ogni singolo suono (es. se il palazzetto ha già la sua sirena) e
@@ -79,6 +100,16 @@ I suoni partono da soli al momento giusto:
   suono incluso.
 - **Uscita audio**: sceglie dove mandare i suoni (casse del palazzetto, HDMI del maxischermo,
   uscita predefinita di Windows).
+
+### Tracce audio
+
+Una playlist di musica che parte da sola **a ogni intervallo** e si ferma quando l'intervallo
+finisce. Si attiva con la casella **Musica negli intervalli**.
+
+- Le tracce si aggiungono trascinandole nella scheda o scegliendo i file. Il programma tiene solo il
+  **riferimento** al file sul PC, non ne fa una copia.
+- Di serie le tracce partono in **ordine casuale**, così non comincia sempre la stessa.
+- Se un file è stato spostato o cancellato compare un'icona ⚠ e la traccia viene saltata.
 
 ## Stile
 

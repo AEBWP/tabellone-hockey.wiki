@@ -43,9 +43,10 @@ televisore) in un tabellone da palazzetto:
 | ⏱️ **Tempo preciso** | Cronometro al decimo di secondo nell'ultimo minuto, periodi, intervalli, supplementari e rigori gestiti in automatico. |
 | 🚨 **Penalità** | Minore, doppia minore, maggiore e cattiva condotta, con coda dei penalizzati e fine anticipata quando la squadra in superiorità segna. |
 | 🥅 **Gol** | Animazione a tutto schermo con il logo della squadra; correzioni del punteggio senza animazione. |
-| 🎨 **7 stili grafici** | Arena, Broadcast, Ghiaccio, Retrò, Classico, Palette ed Essenziale, cambiabili anche a partita in corso. |
+| 🎨 **8 stili grafici** | Arena, Broadcast, Ghiaccio, Retrò, Classico, Palette, Essenziale e LED, cambiabili anche a partita in corso. |
 | 🌍 **5 lingue** | Italiano, inglese, tedesco, spagnolo e francese, scelte separatamente per il tabellone e per la console. |
-| 📋 **Regolamenti** | Senior, Senior playoff, Giovanili, Amatori, Bambini (con la sirena del cambio ogni minuto), oppure regole personalizzate e salvabili. |
+| 📋 **Regolamenti** | Senior, Senior playoff, Giovanili, Amatori, Bambini (con la sirena del cambio ogni minuto) e Torneo Giovanile (un solo cronometro per più campi). Si possono modificare, cancellare e crearne di nuovi. |
+| 🎵 **Musica negli intervalli** | Una playlist di tracce audio dal PC che parte da sola a ogni intervallo, in ordine casuale. |
 | 🛡️ **Squadre e loghi** | Archivio delle squadre con nome, sigla, colore e logo. |
 | 🔊 **Sirene** | Sirena del gol e segnali di fine periodo, timeout e intervallo; si possono usare anche registrazioni proprie. |
 | 💾 **Sempre salvato** | La partita è salvata a ogni azione: se il PC si spegne, riparte da dov'era. |
@@ -62,9 +63,9 @@ televisore) in un tabellone da palazzetto:
 | --- | --- | --- |
 | ![Retrò](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-retro.png) | ![Classico](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-classico.png) | ![Palette](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-palette.png) |
 
-| Essenziale | | |
+| Essenziale | LED | |
 | --- | --- | --- |
-| ![Essenziale](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-essenziale.png) | | |
+| ![Essenziale](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-essenziale.png) | ![LED](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-led.png) | |
 
 Tutti gli stili e le situazioni di gioco: [Il tabellone e gli stili](Il-tabellone-e-gli-stili).
 

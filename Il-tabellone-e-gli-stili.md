@@ -6,7 +6,7 @@ nel regolamento, i **tiri in porta**), e
 si aggiorna da solo a ogni azione dell'operatore. È pensato per schermi 16:9 e si adatta alla
 risoluzione del maxischermo.
 
-## I 7 stili
+## Gli 8 stili
 
 Lo stile si sceglie dalla scheda **Stile** della console: il cambio è **immediato**, anche a
 partita in corso, e resta per le partite successive. Ogni stile ha una piccola **demo animata**
@@ -77,6 +77,23 @@ schermo.
 | Partita | Gol | Presentazione |
 | --- | --- | --- |
 | ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-essenziale.png) | ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-essenziale-gol.png) | ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-essenziale-presentazione.png) |
+
+### LED
+
+Tabellone a LED: cifre e scritte interamente a segmenti luminosi su fondo nero, colori pieni e
+nessuna sfocatura. Gol con la scritta che lampeggia a tutto schermo. Il display ha solo maiuscole
+senza accenti.
+
+| Partita | Gol | Presentazione |
+| --- | --- | --- |
+| ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-led.png) | ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-led-gol.png) | ![](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-led-presentazione.png) |
+
+## Solo cronometro
+
+Con il regolamento [Torneo Giovanile](Squadre-regolamento-audio-e-backup#torneo-giovanile) il
+tabellone mostra soltanto il tempo a tutto schermo, nello stile scelto.
+
+![Solo cronometro](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/tabellone-torneo.png)
 
 ## Le situazioni di gioco
 
