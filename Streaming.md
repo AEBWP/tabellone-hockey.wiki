@@ -5,7 +5,8 @@
 Con lo streaming il pubblico può seguire la partita **dal telefono o dal computer**, ovunque si
 trovi: basta aprire il link del palaghiaccio (o inquadrare il suo QR code). La pagina mostra lo
 **stesso tabellone** del maxischermo, con lo stesso stile, gli stessi loghi e nomi, il punteggio
-e il tempo in tempo reale. Chi guarda può solo scegliere la lingua.
+e il tempo in tempo reale. Chi guarda può solo scegliere la lingua; quella con cui la pagina si
+apre la decidi tu nella console (vedi [Lingua per chi guarda](#lingua-per-chi-guarda)).
 
 | Sul telefono | Quando lo streaming è fermo |
 | --- | --- |
@@ -38,6 +39,13 @@ Lo stato dello streaming si vede sempre sul pulsante della scheda, nella barra i
 pallino grigio quando è spento, il pulsante **verde con scritto "Streaming in corso"** quando è
 attivo.
 
+### Lingua per chi guarda
+
+Nella scheda c'è il campo **Lingua per chi guarda**: è la lingua in cui si apre il tabellone per
+chi segue lo streaming. Di base è la lingua scelta al primo avvio del programma. Ognuno può poi
+cambiarla dalla pagina, e chi l'ha già cambiata resta nella sua. Il cambio arriva subito anche a
+chi sta già guardando.
+
 ### L'anteprima
 
 In basso a destra nella scheda c'è l'**anteprima**: è la stessa pagina che vede il pubblico, in
@@ -62,17 +70,23 @@ della tua società; con **Usa il logo del programma** torni a quello predefinito
   corso"_; la pagina si aggiorna da sola quando avvii lo streaming.
 - **Lo streaming non parte mai da solo**: va avviato ogni volta con il pulsante. Chiudendo il
   programma si ferma, e gli spettatori vedono la schermata d'attesa.
-- **Se cambi nome**, chi ha il link o il QR code vecchio non vede più lo streaming. Il QR code
-  si rigenera con il nuovo link: ricordati di condividere quello nuovo.
+- **Se cambi nome**, chi ha il link o il QR code vecchio non vede più la partita. Il QR code
+  si rigenera con il nuovo link: ricordati di condividere quello nuovo. Il nome vecchio **resta
+  tuo**, con la sua chiave: sotto il campo del nome compare l'elenco **Nomi di questa console**
+  e con un clic ci torni.
 - **Se la connessione cade** durante la partita, la console riprova da sola. Gli spettatori
   vedono un avviso e, al ritorno della rete, il tabellone si riallinea subito con punteggio e
   tempo giusti.
-- **Cambiare PC**: la chiave resta sul PC dove hai registrato il nome. Su un PC nuovo dovrai
-  registrare un nome diverso (oppure, dal vecchio PC, liberare il nome e registrarlo di nuovo).
+- **Cambiare PC**: le chiavi vengono date **una volta sola** e restano sul PC dove hai
+  registrato i nomi. Per portarle su un altro PC usa il **[backup](Squadre-regolamento-audio-e-backup#backup)**:
+  il file contiene tutti i nomi dello streaming con le loro chiavi. Importandolo sul PC nuovo,
+  link e QR code continuano a funzionare. **Tieni il file al sicuro**: con quelle chiavi chiunque
+  può trasmettere sui tuoi link.
 
 ### Impostazioni avanzate
 
 - **Indirizzo del servizio online**: da cambiare solo se si usa un proprio servizio. Cambiandolo,
-  il nome va registrato di nuovo.
-- **Libera il nome**: se non usi più lo streaming, il link e il QR code smettono di funzionare e
-  il nome torna disponibile per altri.
+  il nome va registrato di nuovo su quel servizio; quello vecchio resta salvato.
+- **Libera il nome**: se non usi più lo streaming, il link e il QR code smettono di funzionare,
+  il nome torna disponibile per altri e la sua chiave viene cancellata. È l'unico modo in cui un
+  nome viene liberato.

@@ -23,21 +23,30 @@
 All'avvio compare subito una piccola finestra **"Avvio in corso…"**; dopo qualche secondo si
 apre il programma.
 
-## Primo avvio: scegliere gli schermi
+## Primo avvio: lingua e schermi
+
+Al primo avvio una breve procedura in **tre passi** (lingua, schermi, posizione) prepara il
+programma. In fondo a ogni passo c'è la spunta **Salva preferenze**, già attiva: lasciala così e
+la volta dopo il tabellone parte subito con le stesse scelte.
+
+![Scelta della lingua](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/scelta-lingua.png)
+
+1. **Scegli la lingua** dall'elenco e premi **Avanti**. È la lingua della console e anche quella
+   iniziale del tabellone e dello streaming; puoi cambiarle in qualsiasi momento dalla console.
 
 ![Scelta degli schermi](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/scelta-schermi.png)
 
-1. Collega e accendi il maxischermo **prima** di aprire il programma.
-2. Premi **Mostra il numero su ogni schermo**: su ogni schermo compare un numero grande, così
+2. Collega e accendi il maxischermo **prima** di aprire il programma.
+3. Premi **Mostra il numero su ogni schermo**: su ogni schermo compare un numero grande, così
    capisci quale è quale.
-3. Scegli lo schermo della **Console** (il monitor del PC) e quello del **Tabellone** (il
+4. Scegli lo schermo della **Console** (il monitor del PC) e quello del **Tabellone** (il
    maxischermo). Per il tabellone puoi spuntare **anche più schermi** (per esempio maxischermo e
    un televisore in tribuna): il tabellone è **identico su tutti**.
-4. Premi **Avanti**: per ogni schermo del tabellone scegli la **posizione rispetto al
+5. Premi **Avanti**: per ogni schermo del tabellone scegli la **posizione rispetto al
    pubblico**. **Come la console** se lo schermo è davanti a te, dall'altra parte del campo;
    **Specchiato** se è alle tue spalle o sopra di te, girato verso il pubblico di fronte. Così la
    squadra che il pubblico vede giocare a sinistra è a sinistra anche sul tabellone.
-5. Lascia la spunta **Ricorda la scelta** e premi **Avvia il tabellone**.
+6. Lascia la spunta **Salva preferenze** e premi **Avvia il tabellone**.
 
 ![Posizione rispetto al pubblico](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/scelta-schermi-posizione.png)
 

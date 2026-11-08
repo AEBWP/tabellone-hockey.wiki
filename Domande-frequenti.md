@@ -8,8 +8,9 @@ l'autore. Clicca **Ulteriori informazioni → Esegui comunque**.
 
 ### Posso avere il tabellone in un'altra lingua?
 
-Sì: italiano, inglese, tedesco, spagnolo e francese. La lingua del tabellone si sceglie nella
-scheda **Stile**; quella della console dal menu in alto. Sono indipendenti e restano salvate.
+Sì: italiano, inglese, tedesco, spagnolo e francese. La lingua del tabellone si sceglie con la
+sigla (**IT**, **EN**…) accanto all'anteprima del tabellone, in alto a destra; quella della
+console dal menu 🌐 in alto. Al primo avvio sono uguali. Sono indipendenti e restano salvate.
 
 ### Serve internet?
 

@@ -88,9 +88,15 @@ Vedi [Il tabellone e gli stili](Il-tabellone-e-gli-stili).
 
 ![Scheda Backup](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/console-backup.png)
 
-- **Esporta**: salva in un file l'archivio delle squadre (con i loghi) e i regolamenti salvati.
+- **Esporta**: salva in un file l'archivio delle squadre (con i loghi), i regolamenti salvati,
+  la **lingua della console** e i **nomi dello [streaming](Streaming)** con le loro chiavi.
 - **Importa**: carica un file di backup. Squadre e regolamenti vengono **aggiunti** a quelli
-  presenti; quelli già esistenti vengono aggiornati. Non viene cancellato niente.
+  presenti; quelli già esistenti vengono aggiornati. Non viene cancellato niente. La console passa
+  alla lingua del file e i nomi dello streaming si aggiungono a quelli del PC: se qui non c'era
+  ancora un nome in uso, si usa quello del backup, con lo stesso link e QR code.
+
+> 🔑 Il file contiene le **chiavi segrete dello streaming**: chi lo ha può trasmettere sui tuoi
+> link. Tienilo al sicuro e non condividerlo.
 
 È il modo più comodo per preparare tutto a casa e **portarlo sul PC del palaghiaccio** con una
 chiavetta.

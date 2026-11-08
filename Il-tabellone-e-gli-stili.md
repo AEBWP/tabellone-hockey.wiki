@@ -102,8 +102,10 @@ Le scritte del tabellone (periodi, gol, penalità, timeout, superiorità…) pos
 (per esempio *1. DRITTEL* in tedesco, *1ER TIERS* in francese, *POWER PLAY* in inglese). In
 italiano restano le parole di sempre, come **GOAL** e **VS**.
 
-La lingua si sceglie nella scheda **Stile** della console, alla voce **Lingua del tabellone**: il
-cambio è immediato, resta salvato ed è **indipendente dalla lingua della console** (per esempio
+La lingua si sceglie in alto a destra nella console, nella pillola del tabellone: dopo il
+pulsante **Apri/Chiudi** e l'anteprima c'è la sigla della lingua (**IT**, **EN**…); cliccandola
+si apre l'elenco. Al primo avvio è quella scelta per la console. Il cambio è immediato, resta
+salvato ed è **indipendente dalla lingua della console** (per esempio
 console in italiano e tabellone in inglese per un torneo internazionale).
 
 | English | Deutsch | Español | Français |
