@@ -27,7 +27,8 @@ apre il programma.
 
 Al primo avvio una breve procedura in **tre passi** (lingua, schermi, posizione) prepara il
 programma. In fondo a ogni passo c'è la spunta **Salva preferenze**, già attiva: lasciala così e
-la volta dopo il tabellone parte subito con le stesse scelte.
+la volta dopo il tabellone parte subito con le stesse scelte. La pagina della lingua compare solo
+la prima volta: se riapri la scelta degli schermi, la lingua è un menu in alto a destra.
 
 ![Scelta della lingua](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/scelta-lingua.png)
 
@@ -55,6 +56,11 @@ chiudere **solo dalla console** (pulsante **Chiudi tabellone**), così nessuno l
 sbaglio. La scelta degli schermi si cambia in qualsiasi momento con il pulsante **Schermi…** in
 cima alla console. Se uno degli schermi del tabellone viene scollegato, il tabellone resta sugli
 altri e torna appena lo si ricollega.
+
+Se all'avvio non si trova nessuno degli schermi scelti per il tabellone, la console si apre lo
+stesso e il tabellone resta chiuso: l'anteprima in alto a destra diventa **rossa** e il pulsante
+diventa **Configura schermi**. Ricollega lo schermo e comparirà **Apri tabellone**, senza rifare
+la configurazione; oppure premi **Configura schermi** per sceglierne un altro.
 
 Finché il programma è aperto **il PC non va in standby** e lo schermo non si spegne.
 
