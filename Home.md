@@ -48,7 +48,7 @@ televisore) in un tabellone da palazzetto:
 | 📋 **Regolamenti** | Senior, Senior playoff, Giovanili, Amatori, Bambini (con la sirena del cambio ogni minuto) e Torneo Giovanile (un solo cronometro per più campi). Si possono modificare, cancellare e crearne di nuovi. |
 | 🎵 **Musica negli intervalli** | Una playlist di tracce audio dal PC che parte da sola a ogni intervallo, in ordine casuale. |
 | 🛡️ **Squadre e loghi** | Archivio delle squadre con nome, sigla, colore e logo. |
-| 🔊 **Sirene** | Sirena del gol e segnali di fine periodo, timeout e intervallo; si possono usare anche registrazioni proprie. |
+| 🔊 **Sirene** | Sirena del gol e segnali di fine periodo, timeout e intervallo; per ogni suono si può scegliere una variante inclusa o una registrazione propria. |
 | 💾 **Sempre salvato** | La partita è salvata a ogni azione: se il PC si spegne, riparte da dov'era. |
 | 📴 **Offline** | Non serve internet, né per installarlo né durante la partita. |
 | 📱 **Streaming** | Se c'è internet, il pubblico segue la partita dal telefono con un link e un QR code fissi del palaghiaccio. [Come funziona](Streaming) |

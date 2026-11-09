@@ -95,9 +95,12 @@ I suoni partono da soli al momento giusto:
 - **Volume** e **audio sì/no** (tasto `M`).
 - Si può **disattivare** ogni singolo suono (es. se il palazzetto ha già la sua sirena) e
   **provarlo** con ▶ Prova.
-- **Carica file…**: sostituisce un suono con una propria registrazione (MP3, WAV o OGG), per
-  esempio la sirena vera del palazzetto. Resta salvata nel programma; **Ripristina** torna al
-  suono incluso.
+- **Scelta del suono**: il menu di ogni suono propone il suono **incluso**, le varianti **Tromba
+  ad aria**, **Sirena televisiva** e **Tromba d’ottone**, oppure un **file personale**. Le
+  varianti cambiano solo il timbro: durate e pause del segnale restano sempre uguali.
+- **Carica file…**, nello stesso menu: usa una propria registrazione (MP3, WAV o OGG), per
+  esempio la sirena vera del palazzetto. Resta salvata nel programma; il pulsante per eliminare
+  il file personale la cancella e, se era in uso, si torna al suono incluso.
 - **Uscita audio**: sceglie dove mandare i suoni (casse del palazzetto, HDMI del maxischermo,
   uscita predefinita di Windows).
 

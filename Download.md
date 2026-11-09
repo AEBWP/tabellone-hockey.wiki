@@ -1,7 +1,7 @@
 # Download
 
 <p align="center">
-  <a href="https://github.com/AEBWP/tabellone-hockey/releases/download/v1.0.4/Tabellone-Hockey-1.0.4-installazione.exe"><b>⬇️ Scarica il Tabellone Hockey 1.0.3 per Windows</b></a><br>
+  <a href="https://github.com/AEBWP/tabellone-hockey/releases/download/v1.0.5/Tabellone-Hockey-1.0.5-installazione.exe"><b>⬇️ Scarica il Tabellone Hockey 1.0.5 per Windows</b></a><br>
   <sub>Windows 10 / 11 · 64 bit · circa 116 MB · ultima versione</sub>
 </p>
 
@@ -16,7 +16,8 @@
 
 | Versione | Data | Stato | Download | Novità principali |
 | --- | --- | --- | --- | --- |
-| **1.0.4** | 8 nov 2026 | 🟢 **Ultima** · stabile | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v1.0.4/Tabellone-Hockey-1.0.4-installazione.exe) | Il controllo degli **aggiornamenti** parte subito all'avvio. |
+| **1.0.5** | 9 nov 2026 | 🟢 **Ultima** · stabile | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v1.0.5/Tabellone-Hockey-1.0.5-installazione.exe) | **Varianti dei suoni** incluse per ogni sirena e segnale, con durate e pause sempre uguali. |
+| 1.0.4 | 8 nov 2026 | stabile | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v1.0.4/Tabellone-Hockey-1.0.4-installazione.exe) | Il controllo degli **aggiornamenti** parte subito all'avvio. |
 | 1.0.3 | 8 nov 2026 | stabile | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v1.0.3/Tabellone-Hockey-1.0.3-installazione.exe) | Stile **LED** a segmenti, testi più grandi in tutti gli stili, retrò senza bagliori, **tracce audio** negli intervalli, regolamento **Torneo Giovanile** (solo cronometro), regolamenti tutti modificabili e cancellabili · [note](https://github.com/AEBWP/tabellone-hockey/releases/tag/v1.0.3) |
 | 1.0.2 | 8 nov 2026 | stabile | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v1.0.2/Tabellone-Hockey-1.0.2-installazione.exe) | Primo avvio in tre passi (**lingua**, schermi, posizione) con **Salva preferenze**, lingua del tabellone accanto all'anteprima, **lingua iniziale dello streaming**, nomi e chiavi dello streaming nel **backup** · [note](https://github.com/AEBWP/tabellone-hockey/releases/tag/v1.0.2) |
 | 1.0.1 | 7 nov 2026 | stabile | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v1.0.1/Tabellone-Hockey-1.0.1-installazione.exe) | Gol e timeout solo a gioco in corso, correzioni al posto di **Annulla**, gol annullato con **−1** che rimette in corso la penalità, risultato ricalcolato come da regolamento · [note](https://github.com/AEBWP/tabellone-hockey/releases/tag/v1.0.1) |
