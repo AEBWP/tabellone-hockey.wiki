@@ -91,6 +91,7 @@ I suoni partono da soli al momento giusto:
 | **Fine timeout** | Quando i secondi del timeout finiscono |
 | **Fine intervallo** | Tre segnali brevi: le squadre tornano in pista |
 | **Sirena del cambio** | A intervalli regolari mentre il tempo scorre, se attivata nel regolamento (Bambini e Torneo Giovanile: ogni minuto) |
+| **Tromba manuale** | Solo quando la suona l'operatore: finché tiene premuto il pulsante 🎺 accanto al cronometro o il tasto `T` |
 
 - **Volume** e **audio sì/no** (tasto `M`).
 - Si può **disattivare** ogni singolo suono (es. se il palazzetto ha già la sua sirena) e

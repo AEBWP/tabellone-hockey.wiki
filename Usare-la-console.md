@@ -130,6 +130,7 @@ azione ha la sua correzione, sempre disponibile:
 | `→` | Gol della squadra a destra |
 | `Maiusc` + `←` | Tiro in porta squadra a sinistra |
 | `Maiusc` + `→` | Tiro in porta squadra a destra |
+| `T` | Tromba: suona finché si tiene premuto |
 | `M` | Audio sì / no |
 | `F1` | Apri / chiudi la guida |
 
