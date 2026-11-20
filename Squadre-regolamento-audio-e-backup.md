@@ -61,6 +61,8 @@ serie è spento.
 tabellone)** compaiono i pulsanti nella console e il conteggio su tutti i tabelloni.
 
 Si possono cambiare: numero e durata dei periodi, intervallo, decimi nell'ultimo minuto,
+**tempo in progressivo** (il tempo sale da 0:00 invece di scendere: cambia solo come si legge,
+durata dei periodi, penalità e sirene restano quelle del regolamento),
 supplementare (durata, quanti, giocatori in pista, pausa prima), rigori (tiratori per squadra),
 durata delle penalità (minore, maggiore, cattiva condotta), quanti giocatori possono essere
 penalizzati insieme, durata e numero dei timeout, sirena del cambio e tiri in porta.
@@ -107,8 +109,9 @@ I suoni partono da soli al momento giusto:
 
 ### Tracce audio
 
-Una playlist di musica che parte da sola **a ogni intervallo** e si ferma quando l'intervallo
-finisce. Si attiva con la casella **Musica negli intervalli**.
+Una playlist di musica che parte da sola **a ogni intervallo** e **2 secondi dopo ogni stop del
+tempo** durante il periodo (arbitro, timeout). Si ferma quando l'intervallo finisce o il tempo
+riparte. Si attiva con la casella **Musica negli intervalli e a tempo fermo**.
 
 - Le tracce si aggiungono trascinandole nella scheda o scegliendo i file. Il programma tiene solo il
   **riferimento** al file sul PC, non ne fa una copia.

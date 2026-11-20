@@ -45,7 +45,11 @@ Prima del via si possono preparare [squadre, regolamento e stile](Squadre-regola
   **barra spaziatrice**. La barra spaziatrice fa sempre quello che fa il pulsante grande: anche
   **Termina intervallo** e, a fine partita, **Nuova partita**.
 - Il tempo è sempre preciso: è calcolato dall'orologio del PC, non "a scatti". Nell'ultimo minuto
-  mostra i **decimi di secondo**.
+  mostra i **decimi di secondo**. Con il regolamento **Tempo in progressivo** il tempo sale da 0:00
+  invece di scendere.
+- **Tempo totale di gioco**: la riga sotto il pulsante grande. Parte da zero a inizio partita e
+  avanza solo a tempo in moto, senza azzerarsi al cambio di periodo (l'intervallo non conta).
+  **Correggi tempo…** e **Fine periodo** lo correggono di conseguenza. Col solo cronometro non compare.
 - A zero il periodo finisce da solo: suona la sirena, parte l'**intervallo** con il suo conto
   alla rovescia e poi il periodo successivo è pronto. **Termina intervallo** lo chiude prima.
 - **Correggi tempo…**: imposta il tempo esatto se il cronometro ufficiale è diverso. Il tempo non si
