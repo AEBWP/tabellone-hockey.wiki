@@ -107,15 +107,33 @@ I suoni partono da soli al momento giusto:
 - **Uscita audio**: sceglie dove mandare i suoni (casse del palazzetto, HDMI del maxischermo,
   uscita predefinita di Windows).
 
-### Tracce audio
+### Scheda Musica
 
-Una playlist di musica che parte da sola **a ogni intervallo** e **2 secondi dopo ogni stop del
-tempo** durante il periodo (arbitro, timeout). Si ferma quando l'intervallo finisce o il tempo
-riparte. Si attiva con la casella **Musica negli intervalli e a tempo fermo**.
+![Scheda Musica](https://raw.githubusercontent.com/wiki/AEBWP/tabellone-hockey/images/console-musica.png)
 
-- Le tracce si aggiungono trascinandole nella scheda o scegliendo i file. Il programma tiene solo il
-  **riferimento** al file sul PC, non ne fa una copia.
-- Di serie le tracce partono in **ordine casuale**, così non comincia sempre la stessa.
+Le tracce audio hanno una scheda tutta loro, tra **Squadre** e **Streaming**. Accanto al titolo
+c'è un pallino: **grigio** a musica ferma, **verde** quando suona (si accende subito, anche
+durante i 2 secondi di attesa).
+
+- **Durante la partita** comandano le regole: a tempo in moto c'è silenzio. La musica parte da
+  sola alla sirena di fine periodo e **2 secondi dopo ogni stop del tempo** (arbitro, timeout), e
+  si ferma subito quando il tempo riparte o l'intervallo finisce.
+- **Prima della partita** non parte nulla da solo: **▶ Avvia musica** la fa partire a mano
+  nell'attesa e si ferma da sola al via. Con il tempo in moto il pulsante è spento e il
+  tooltip dice «Partita in corso».
+- **⏹ Ferma musica** la spegne subito, anche durante una pausa; **⏭ Traccia successiva** passa
+  alla prossima.
+- **Musica automatica** / **Musica disattivata**: se disattivata la musica non parte mai, né da
+  sola né a mano. Il pulsante generale con l'altoparlante, in alto, resta il master: silenzia
+  tutti i suoni, musica compresa.
+- **Riprendi canzone precedente** (di serie attivo): alla pausa la traccia si ferma a metà e alla
+  pausa dopo riprende da dove era; spento, ogni volta se ne sceglie una nuova.
+- Le tracce sono sempre in **ordine casuale** e nessuna si ripete finché non sono state suonate
+  tutte; a ogni **nuova partita** si riparte da zero, con una traccia a caso. Il **▶** accanto a
+  una traccia la fa partire subito, anche se era già stata suonata.
+- Le tracce si aggiungono trascinandole nella scheda o scegliendo i file. Nel programma installato
+  si tiene solo il **riferimento** al file sul PC; nel browser il file viene conservato
+  nell'archivio interno, così non va ricaricato a ogni riavvio.
 - Se un file è stato spostato o cancellato compare un'icona ⚠ e la traccia viene saltata.
 
 ## Stile

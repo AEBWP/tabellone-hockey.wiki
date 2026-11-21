@@ -46,7 +46,7 @@ televisore) in un tabellone da palazzetto:
 | 🎨 **8 stili grafici** | Arena, Broadcast, Ghiaccio, Retrò, Classico, Palette, Essenziale e LED, cambiabili anche a partita in corso. |
 | 🌍 **5 lingue** | Italiano, inglese, tedesco, spagnolo e francese, scelte separatamente per il tabellone e per la console. |
 | 📋 **Regolamenti** | Senior, Senior playoff, Giovanili, Amatori, Bambini (con la sirena del cambio ogni minuto) e Torneo Giovanile (un solo cronometro per più campi). Si possono modificare, cancellare e crearne di nuovi. |
-| 🎵 **Musica negli intervalli** | Una playlist di tracce audio dal PC che parte da sola a ogni intervallo, in ordine casuale. |
+| 🎵 **Musica** | Scheda con una playlist di tracce audio dal PC: parte da sola a intervalli e pause, a mano prima della partita, in ordine casuale senza ripetizioni. |
 | 🛡️ **Squadre e loghi** | Archivio delle squadre con nome, sigla, colore e logo. |
 | 🔊 **Sirene** | Sirena del gol e segnali di fine periodo, timeout e intervallo; per ogni suono si può scegliere una variante inclusa o una registrazione propria. |
 | 💾 **Sempre salvato** | La partita è salvata a ogni azione: se il PC si spegne, riparte da dov'era. |
