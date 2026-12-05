@@ -1,7 +1,7 @@
 # Download
 
 <p align="center">
-  <a href="https://github.com/AEBWP/tabellone-hockey/releases/download/v1.0.9/Tabellone-Hockey-1.0.9-installazione.exe"><b>⬇️ Scarica il Tabellone Hockey 1.0.9 per Windows</b></a><br>
+  <a href="https://github.com/AEBWP/tabellone-hockey/releases/download/v1.0.10/Tabellone-Hockey-1.0.10-installazione.exe"><b>⬇️ Scarica il Tabellone Hockey 1.0.10 per Windows</b></a><br>
   <sub>Windows 10 / 11 · 64 bit · circa 116 MB · ultima versione</sub>
 </p>
 
@@ -16,7 +16,8 @@
 
 | Versione | Data | Stato | Download | Novità principali |
 | --- | --- | --- | --- | --- |
-| **1.0.9** | 21 nov 2026 | 🟢 **Ultima** · stabile | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v1.0.9/Tabellone-Hockey-1.0.9-installazione.exe) | **Scheda Musica** con avvio e stop a mano prima della partita, canzoni sempre diverse senza ripetizioni, **riprendi canzone precedente** e barra in alto più ordinata. |
+| **1.0.10** | 5 dic 2026 | 🟢 **Ultima** · stabile | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v1.0.10/Tabellone-Hockey-1.0.10-installazione.exe) | **Musica da CD** come playlist temporanea e avvio indipendente dalla rete (Wi-Fi senza internet). |
+| 1.0.9 | 21 nov 2026 | stabile | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v1.0.9/Tabellone-Hockey-1.0.9-installazione.exe) | **Scheda Musica** con avvio e stop a mano prima della partita, canzoni sempre diverse senza ripetizioni, **riprendi canzone precedente** e barra in alto più ordinata. |
 | 1.0.8 | 20 nov 2026 | stabile | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v1.0.8/Tabellone-Hockey-1.0.8-installazione.exe) | **Musica anche a tempo fermo** (parte 2 secondi dopo ogni stop del tempo), **Tempo totale di gioco** sotto Avvia/Ferma e **tempo in progressivo** nel regolamento. |
 | 1.0.7 | 10 nov 2026 | stabile | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v1.0.7/Tabellone-Hockey-1.0.7-installazione.exe) | **Tromba manuale**: un pulsante tondo accanto al cronometro (tasto **T**) che suona finché lo si tiene premuto, con il suo suono nelle impostazioni Audio. |
 | 1.0.6 | 9 nov 2026 | stabile | [⬇️ Installer (.exe)](https://github.com/AEBWP/tabellone-hockey/releases/download/v1.0.6/Tabellone-Hockey-1.0.6-installazione.exe) | **Scelta degli schermi ricordata** anche se un monitor manca, anteprima in rosso con **Configura schermi**, lingua a tutta pagina solo al primo avvio, **Partita corrente** accanto a Nuova partita. |

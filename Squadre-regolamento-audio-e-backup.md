@@ -135,6 +135,11 @@ durante i 2 secondi di attesa).
   si tiene solo il **riferimento** al file sul PC; nel browser il file viene conservato
   nell'archivio interno, così non va ricaricato a ogni riavvio.
 - Se un file è stato spostato o cancellato compare un'icona ⚠ e la traccia viene saltata.
+- **💿 Usa un CD** (solo nel programma per Windows): appena nel lettore c'è un disco con musica,
+  le sue canzoni diventano una **playlist temporanea** al posto di quella locale. Vale per i CD
+  audio e per i CD di file audio. Se il disco viene tolto o non si legge, o premendo
+  **↩ Torna alla playlist locale**, si riprende la propria playlist. Un lettore USB si può
+  collegare anche a programma aperto.
 
 ## Stile
 
